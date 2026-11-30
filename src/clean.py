@@ -1,6 +1,6 @@
 """Clean the raw export into an analysis-ready table.
 
-Every step is counted and written to outputs/powerbi/cleaning_log.csv so the
+Every step is counted and written to outputs/tableau/cleaning_log.csv so the
 report can quote exact numbers instead of "handled missing values".
 """
 import re
@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 
 from src.config import (
-    CLEAN_FILE, DEPARTMENTS, PASS_MARK, POWERBI_DIR, RAW_FILE, VALID_RANGES,
+    CLEAN_FILE, DEPARTMENTS, PASS_MARK, TABLEAU_DIR, RAW_FILE, VALID_RANGES,
 )
 
 NUMERIC_COLS = list(VALID_RANGES)
@@ -126,7 +126,7 @@ def main() -> pd.DataFrame:
     raw = pd.read_csv(RAW_FILE)
     df, log = clean(raw)
     df.to_csv(CLEAN_FILE, index=False)
-    log.to_csv(POWERBI_DIR / "cleaning_log.csv", index=False)
+    log.to_csv(TABLEAU_DIR / "cleaning_log.csv", index=False)
     print(f"[clean] {len(raw):,} raw -> {len(df):,} clean rows")
     for _, r in log.iterrows():
         print(f"         {r.Step:<16} {r.Rows_Affected:>5}  {r.Detail}")

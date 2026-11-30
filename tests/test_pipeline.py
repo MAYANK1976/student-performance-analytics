@@ -13,14 +13,14 @@ import pytest
 import run_pipeline
 from src.clean import clean, standardise_department
 from src.config import (
-    ROOT, CLEAN_FILE, MODEL_DIR, MODEL_FEATURES, PASS_MARK, POWERBI_DIR, RAW_FILE, VALID_RANGES,
+    ROOT, CLEAN_FILE, MODEL_DIR, MODEL_FEATURES, PASS_MARK, TABLEAU_DIR, RAW_FILE, VALID_RANGES,
 )
 
 
 @pytest.fixture(scope="session")
 def fact():
     run_pipeline.main()
-    return pd.read_csv(POWERBI_DIR / "fact_student_semester.csv")
+    return pd.read_csv(TABLEAU_DIR / "fact_student_semester.csv")
 
 
 # ---------------------------------------------------------------- cleaning
@@ -82,10 +82,10 @@ def test_probabilities_are_out_of_fold(fact):
 
 
 def test_metrics_table_matches_fact_table(fact):
-    m = pd.read_csv(POWERBI_DIR / "model_metrics.csv")
+    m = pd.read_csv(TABLEAU_DIR / "model_metrics.csv")
     sel = m[(m.Selected == "Yes") & m.Evaluation.str.startswith("5-fold")].iloc[0]
     acc = (fact.Pass_Fail == fact.Predicted_Pass_Fail).mean()
-    assert abs(sel.Accuracy - acc) < 1e-3                  # Power BI DAX == reported number
+    assert abs(sel.Accuracy - acc) < 1e-3                  # Tableau calculated field == reported number
     assert sel.ROC_AUC > 0.80
 
 
@@ -93,19 +93,19 @@ def test_model_beats_majority_baseline(fact):
     """Always predicting 'Pass' gets ~82% accuracy but catches zero at-risk students."""
     pass_share = (fact.Pass_Fail == "Pass").mean()
     baseline_macro_f1 = (2 * pass_share / (1 + pass_share)) / 2   # F1(Pass), F1(Fail)=0
-    m = pd.read_csv(POWERBI_DIR / "model_metrics.csv")
+    m = pd.read_csv(TABLEAU_DIR / "model_metrics.csv")
     sel = m[(m.Selected == "Yes") & m.Evaluation.str.startswith("5-fold")].iloc[0]
     assert sel.Recall_Fail > 0.6                            # baseline recall would be 0
     assert sel.Macro_F1 > baseline_macro_f1 + 0.2
 
 
 # ---------------------------------------------------------------- outputs
-def test_powerbi_outputs_exist(fact):
+def test_tableau_outputs_exist(fact):
     for f in ["fact_student_semester", "dim_department", "dim_faculty", "dim_student",
               "model_metrics", "model_metrics_long", "confusion_matrix", "feature_importance",
               "cluster_profile", "dept_semester_trend", "regression_metrics", "cleaning_log",
               "fairness_by_group", "eda_correlations", "cluster_k_selection"]:
-        assert (POWERBI_DIR / f"{f}.csv").exists(), f
+        assert (TABLEAU_DIR / f"{f}.csv").exists(), f
     assert set(fact.Segment) == {"At-Risk", "Borderline", "High Achiever"}
     assert set(fact.Risk_Band) <= {"High", "Medium", "Low"}
     card = json.loads((MODEL_DIR / "model_card.json").read_text())
@@ -113,10 +113,10 @@ def test_powerbi_outputs_exist(fact):
 
 
 def test_relationships_are_valid(fact):
-    """Every key in the fact table exists in its dimension (Power BI many-to-one)."""
-    dept = pd.read_csv(POWERBI_DIR / "dim_department.csv")
-    fac = pd.read_csv(POWERBI_DIR / "dim_faculty.csv")
-    stu = pd.read_csv(POWERBI_DIR / "dim_student.csv")
+    """Every key in the fact table exists in its dimension (Tableau many-to-one relationships)."""
+    dept = pd.read_csv(TABLEAU_DIR / "dim_department.csv")
+    fac = pd.read_csv(TABLEAU_DIR / "dim_faculty.csv")
+    stu = pd.read_csv(TABLEAU_DIR / "dim_student.csv")
     assert dept.Dept_Code.is_unique and fac.Mentor_ID.is_unique and stu.Student_ID.is_unique
     assert set(fact.Dept_Code) <= set(dept.Dept_Code)
     assert set(fact.Mentor_ID) <= set(fac.Mentor_ID)

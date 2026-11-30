@@ -19,7 +19,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import PolynomialFeatures
 
 from src.config import (
-    FIG_DIR, MODEL_DIR, MODEL_FEATURES, POWERBI_DIR, RANDOM_STATE, TARGET_SCORE, make_preprocessor, student_folds,
+    FIG_DIR, MODEL_DIR, MODEL_FEATURES, TABLEAU_DIR, RANDOM_STATE, TARGET_SCORE, make_preprocessor, student_folds,
 )
 
 
@@ -47,12 +47,12 @@ def run(df: pd.DataFrame) -> pd.DataFrame:
         model.fit(X.iloc[tr], y.iloc[tr])
         rows.append({"Model": name, "Evaluation": "Holdout test (20% of students)",
                      **_metrics(y.iloc[te], model.predict(X.iloc[te]))})
-        oof = cross_val_predict(candidates()[name], X, y, cv=cv, groups=groups)
+        oof = cross_val_predict(candidates()[name], X, y, cv=cv)
         oof_preds[name] = oof
         rows.append({"Model": name, "Evaluation": "5-fold grouped CV (all rows)",
                      **_metrics(y, oof)})
     metrics = pd.DataFrame(rows).round(4)
-    metrics.to_csv(POWERBI_DIR / "regression_metrics.csv", index=False)
+    metrics.to_csv(TABLEAU_DIR / "regression_metrics.csv", index=False)
 
     cvm = metrics[metrics.Evaluation.str.startswith("5-fold")].set_index("Model")
     best = cvm["RMSE"].idxmin()
@@ -79,7 +79,7 @@ def run(df: pd.DataFrame) -> pd.DataFrame:
                                "Trend": "Improving" if slope > 0.5
                                else "Declining" if slope < -0.5 else "Stable"})
     trend = pd.DataFrame(trend_rows)
-    trend.to_csv(POWERBI_DIR / "dept_semester_trend.csv", index=False)
+    trend.to_csv(TABLEAU_DIR / "dept_semester_trend.csv", index=False)
 
     # Figure: predicted vs actual
     fig, ax = plt.subplots(figsize=(6, 6))

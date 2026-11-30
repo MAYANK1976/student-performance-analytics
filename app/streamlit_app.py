@@ -2,7 +2,7 @@
 
     streamlit run app/streamlit_app.py
 
-Mirrors the Power BI report pages (Overview, Performance Tracker, Segmentation,
+Mirrors the Tableau dashboards (Overview, Performance Tracker, Segmentation,
 Prediction, Student Detail) and adds a What-If predictor that scores a new
 student with the trained models.
 """
@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from src.config import (  # noqa: E402
-    DEPARTMENTS, HIGH_RISK_BELOW, MEDIUM_RISK_BELOW, MODEL_DIR, PASS_MARK, POWERBI_DIR,
+    DEPARTMENTS, HIGH_RISK_BELOW, MEDIUM_RISK_BELOW, MODEL_DIR, PASS_MARK, TABLEAU_DIR,
 )
 
 st.set_page_config(page_title="Student Performance Analytics", page_icon="🎓", layout="wide")
@@ -37,7 +37,7 @@ W = "stretch"
 
 # ---------------------------------------------------------------- data loading
 def _ensure_outputs():
-    needed = [POWERBI_DIR / "fact_student_semester.csv", MODEL_DIR / "pass_classifier.joblib"]
+    needed = [TABLEAU_DIR / "fact_student_semester.csv", MODEL_DIR / "pass_classifier.joblib"]
     if not all(p.exists() for p in needed):
         with st.spinner("First run: building dataset and training models (~20 s)..."):
             import run_pipeline
@@ -47,7 +47,7 @@ def _ensure_outputs():
 @st.cache_data
 def load_tables():
     _ensure_outputs()
-    t = {name: pd.read_csv(POWERBI_DIR / f"{name}.csv") for name in [
+    t = {name: pd.read_csv(TABLEAU_DIR / f"{name}.csv") for name in [
         "fact_student_semester", "model_metrics", "confusion_matrix", "feature_importance",
         "cluster_profile", "dept_semester_trend", "cleaning_log", "regression_metrics",
         "fairness_by_group", "cluster_k_selection"]}
@@ -90,7 +90,7 @@ st.sidebar.markdown(f"**{len(df):,}** records · **{df.Student_ID.nunique():,}**
 st.sidebar.caption("Synthetic, reproducible dataset (seed 42). See README for details.")
 
 st.title("Student Performance Analysis & Prediction")
-st.caption("Python (pandas, scikit-learn) pipeline → Power BI-ready tables → this live dashboard")
+st.caption("Python (pandas, scikit-learn) pipeline → Tableau-ready tables → this interactive dashboard")
 
 if df.empty:
     st.warning("No records match the selected filters.")
@@ -422,7 +422,7 @@ with tabs[6]:
 5. **Regression** – linear vs polynomial; also per-department semester trend slopes.
 6. **Classification** – Logistic Regression vs Random Forest, class-balanced, evaluated with
    student-grouped CV; out-of-fold `pass_prob` stored for every record.
-7. **Export** – star schema CSVs in `outputs/powerbi/` for the Power BI report.
+7. **Export** – star schema CSVs in `outputs/tableau/` for the Tableau dashboards.
 """)
     st.download_button("Download fact table (CSV)",
                        fact.to_csv(index=False), "fact_student_semester.csv", "text/csv")

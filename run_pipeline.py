@@ -29,7 +29,7 @@ def main(use_existing_raw: bool = False) -> pd.DataFrame:
     df = classification.run(df)
     export.run(df)
 
-    print(f"\nDone in {time.time() - t0:.1f}s. Load outputs/powerbi/*.csv into Power BI, "
+    print(f"\nDone in {time.time() - t0:.1f}s. Load outputs/tableau/*.csv into Tableau, "
           "or run:  streamlit run app/streamlit_app.py")
     return df
 

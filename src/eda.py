@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 import seaborn as sns
 
-from src.config import CLEAN_FILE, FIG_DIR, PASS_MARK, POWERBI_DIR
+from src.config import CLEAN_FILE, FIG_DIR, PASS_MARK, TABLEAU_DIR
 
 PALETTE = {"Pass": "#2E7D6B", "Fail": "#C8553D"}
 sns.set_theme(style="whitegrid", context="notebook")
@@ -86,7 +86,7 @@ def run(df: pd.DataFrame) -> pd.DataFrame:
     summary = (corr["Final_Score"].drop("Final_Score").sort_values(ascending=False)
                .rename("Correlation_with_Final_Score").reset_index()
                .rename(columns={"index": "Indicator"}))
-    summary.to_csv(POWERBI_DIR / "eda_correlations.csv", index=False)
+    summary.to_csv(TABLEAU_DIR / "eda_correlations.csv", index=False)
     print("[eda] 6 figures -> reports/figures/ ; strongest driver:",
           f"{summary.iloc[0].Indicator} (r={summary.iloc[0].Correlation_with_Final_Score:.2f})")
     return summary

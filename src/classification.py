@@ -25,7 +25,7 @@ from sklearn.model_selection import GroupShuffleSplit, cross_val_predict
 from sklearn.pipeline import make_pipeline
 
 from src.config import (
-    FIG_DIR, HIGH_RISK_BELOW, MEDIUM_RISK_BELOW, MODEL_DIR, MODEL_FEATURES, POWERBI_DIR,
+    FIG_DIR, HIGH_RISK_BELOW, MEDIUM_RISK_BELOW, MODEL_DIR, MODEL_FEATURES, TABLEAU_DIR,
     RANDOM_STATE, TARGET_CLASS, make_preprocessor, student_folds,
 )
 
@@ -77,7 +77,7 @@ def run(df: pd.DataFrame) -> pd.DataFrame:
         holdout[name] = (model, p_te)
         rows.append({"Model": name, "Evaluation": "Holdout test (20% of students)",
                      **_metrics(y.iloc[te].values, p_te)})
-        p_oof = cross_val_predict(candidates()[name], X, y, cv=cv, groups=groups,
+        p_oof = cross_val_predict(candidates()[name], X, y, cv=cv,
                                   method="predict_proba")[:, 1]
         oof_prob[name] = p_oof
         rows.append({"Model": name, "Evaluation": "5-fold grouped CV (all rows)",
@@ -89,12 +89,12 @@ def run(df: pd.DataFrame) -> pd.DataFrame:
     cvm = metrics[metrics.Evaluation.str.startswith("5-fold")].set_index("Model")
     best = cvm["ROC_AUC"].idxmax()
     metrics["Selected"] = np.where(metrics.Model == best, "Yes", "No")
-    metrics.to_csv(POWERBI_DIR / "model_metrics.csv", index=False)
+    metrics.to_csv(TABLEAU_DIR / "model_metrics.csv", index=False)
 
-    # Long format (Model, Evaluation, Metric, Value) -- easiest for Power BI cards
+    # Long format (Model, Evaluation, Metric, Value) -- easiest for Tableau KPI sheets
     (metrics.melt(id_vars=["Model", "Evaluation", "Selected"], var_name="Metric",
                   value_name="Value")
-     .to_csv(POWERBI_DIR / "model_metrics_long.csv", index=False))
+     .to_csv(TABLEAU_DIR / "model_metrics_long.csv", index=False))
 
     # Confusion matrix of the selected model on the holdout students
     _, p_te = holdout[best]
@@ -102,7 +102,7 @@ def run(df: pd.DataFrame) -> pd.DataFrame:
     labels = ["Fail", "Pass"]
     pd.DataFrame([{"Actual": labels[i], "Predicted": labels[j], "Count": int(cm[i, j])}
                   for i in range(2) for j in range(2)]
-                 ).to_csv(POWERBI_DIR / "confusion_matrix.csv", index=False)
+                 ).to_csv(TABLEAU_DIR / "confusion_matrix.csv", index=False)
 
     fig, ax = plt.subplots(figsize=(4.8, 4))
     sns.heatmap(cm, annot=True, fmt="d", cmap="Blues", cbar=False,
@@ -118,7 +118,7 @@ def run(df: pd.DataFrame) -> pd.DataFrame:
     imp = (pd.DataFrame({"Feature": MODEL_FEATURES, "Importance": pi.importances_mean,
                          "Std": pi.importances_std})
            .sort_values("Importance", ascending=False).round(4))
-    imp.to_csv(POWERBI_DIR / "feature_importance.csv", index=False)
+    imp.to_csv(TABLEAU_DIR / "feature_importance.csv", index=False)
 
     fig, ax = plt.subplots(figsize=(7, 4))
     sns.barplot(imp, y="Feature", x="Importance", color="#2E5E8C", ax=ax)
@@ -153,7 +153,7 @@ def run(df: pd.DataFrame) -> pd.DataFrame:
                               "Flagged_High_Risk_Rate": round((g.Risk_Band == "High").mean() * 100, 2),
                               "Accuracy": round(m["Accuracy"], 4),
                               "Recall_Fail": round(m["Recall_Fail"], 4)})
-    pd.DataFrame(fair_rows).to_csv(POWERBI_DIR / "fairness_by_group.csv", index=False)
+    pd.DataFrame(fair_rows).to_csv(TABLEAU_DIR / "fairness_by_group.csv", index=False)
 
     b = cvm.loc[best]
     print(f"[classify] selected={best}  CV acc={b.Accuracy:.3f} recall(Fail)={b.Recall_Fail:.3f} "

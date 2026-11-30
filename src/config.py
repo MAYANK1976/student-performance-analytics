@@ -9,14 +9,14 @@ ROOT = Path(__file__).resolve().parents[1]
 # ---------- paths ----------
 RAW_DIR = ROOT / "data" / "raw"
 PROCESSED_DIR = ROOT / "data" / "processed"
-POWERBI_DIR = ROOT / "outputs" / "powerbi"
+TABLEAU_DIR = ROOT / "outputs" / "tableau"
 FIG_DIR = ROOT / "reports" / "figures"
 MODEL_DIR = ROOT / "models"
 
 RAW_FILE = RAW_DIR / "student_performance_raw.csv"
 CLEAN_FILE = PROCESSED_DIR / "student_performance_clean.csv"
 
-for _d in (RAW_DIR, PROCESSED_DIR, POWERBI_DIR, FIG_DIR, MODEL_DIR):
+for _d in (RAW_DIR, PROCESSED_DIR, TABLEAU_DIR, FIG_DIR, MODEL_DIR):
     _d.mkdir(parents=True, exist_ok=True)
 
 # ---------- reproducibility ----------

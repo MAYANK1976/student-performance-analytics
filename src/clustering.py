@@ -17,7 +17,7 @@ from sklearn.metrics import silhouette_score
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
-from src.config import CLUSTER_FEATURES, FIG_DIR, MODEL_DIR, POWERBI_DIR, RANDOM_STATE
+from src.config import CLUSTER_FEATURES, FIG_DIR, MODEL_DIR, TABLEAU_DIR, RANDOM_STATE
 
 N_SEGMENTS = 3
 SEGMENT_NAMES = ["At-Risk", "Borderline", "High Achiever"]   # ordered low -> high
@@ -36,7 +36,7 @@ def run(df: pd.DataFrame) -> pd.DataFrame:
         sil.append({"k": k, "Silhouette": round(silhouette_score(Xs, labels), 4),
                     "Inertia": round(p[-1].inertia_, 1)})
     sil = pd.DataFrame(sil)
-    sil.to_csv(POWERBI_DIR / "cluster_k_selection.csv", index=False)
+    sil.to_csv(TABLEAU_DIR / "cluster_k_selection.csv", index=False)
 
     seg = make_pipeline(StandardScaler(),
                         KMeans(N_SEGMENTS, n_init=10, random_state=RANDOM_STATE))
@@ -53,7 +53,7 @@ def run(df: pd.DataFrame) -> pd.DataFrame:
     joblib.dump({"pipeline": seg, "rank": rank, "names": SEGMENT_NAMES},
                 MODEL_DIR / "segmenter.joblib")
 
-    # Cluster profile table (feeds the Power BI segmentation page)
+    # Cluster profile table (feeds the Tableau segmentation dashboard)
     profile = (out.groupby("Segment")
                .agg(Students=("Student_ID", "count"),
                     Avg_Attendance=("Attendance_Pct", "mean"),
@@ -66,7 +66,7 @@ def run(df: pd.DataFrame) -> pd.DataFrame:
                     Pass_Rate=("Pass_Fail", lambda s: (s == "Pass").mean() * 100))
                .reindex(SEGMENT_NAMES).round(2).reset_index())
     profile["Share_Pct"] = (profile["Students"] / profile["Students"].sum() * 100).round(1)
-    profile.to_csv(POWERBI_DIR / "cluster_profile.csv", index=False)
+    profile.to_csv(TABLEAU_DIR / "cluster_profile.csv", index=False)
 
     # Figure: PCA projection of segments
     pcs = PCA(2, random_state=RANDOM_STATE).fit_transform(seg[:-1].transform(X))

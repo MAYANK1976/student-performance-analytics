@@ -1,15 +1,16 @@
 # 🎓 Student Performance Analysis & Prediction
-### Python (pandas · scikit-learn) + Power BI · with a live Streamlit demo
+### Python (pandas · scikit-learn) + Tableau · with an interactive Streamlit dashboard
 
 An end-to-end academic analytics system. It cleans raw student records, segments students
 by behaviour (clustering), tracks score trends (regression) and predicts pass/fail outcomes
-early enough to intervene (classification). Results go to Power BI-ready tables and an
+early enough to intervene (classification). Results go to Tableau-ready tables and an
 interactive web dashboard.
 
-> **Live demo:** `https://<your-app>.streamlit.app` (see *Deploy the live demo* below)
-> **Power BI report:** `powerbi/Student_Performance_Dashboard.pbix`
+- **Repository:** https://github.com/MAYANK1976/student-performance-analytics
+- **Dashboard:** `streamlit run app/streamlit_app.py` (see *Quick start*)
+- **Tableau workbook:** `tableau/Student_Performance_Dashboard.twbx`
 
-**Team:** Sangam Sharma (590013997) · Mayank Bansal (590018606) · Yash Kankani (590012103)
+**Team:** Mayank Bansal (590018606) · Sangam Sharma (590013997) · Yash Kankani (590012103)
 B.Tech CSE · UPES Dehradun
 
 ---
@@ -37,16 +38,16 @@ programme, a false alarm costs a conversation, while a missed student costs a fa
 - **Real data cleaning:** duplicates, `"78%"` text, out-of-range values, 20+ department spellings, missing values; every step counted in `cleaning_log.csv`
 - **Three ML tasks:** KMeans segmentation, linear/polynomial regression, Logistic Regression vs Random Forest classification
 - **Honest evaluation:** student-grouped CV (no student is in both train and test), out-of-fold probabilities, no target leakage, fairness check by gender and department
-- **Power BI star schema:** fact + 3 dimensions + metric tables, DAX measures, theme and a page-by-page build guide
-- **Live dashboard:** 7-tab Streamlit app with filters, drill-down to a student, a downloadable at-risk watch list and a **What-If predictor** that tests interventions
-- **12 automated tests** covering cleaning rules, leakage, metric consistency, Power BI keys and the app
+- **Tableau data model:** fact table + 3 dimensions + metric tables, calculated fields, 5 dashboards and a story, with a step-by-step build guide
+- **Interactive dashboard:** 7-tab Streamlit app with filters, drill-down to a student, a downloadable at-risk watch list and a **What-If predictor** that tests interventions
+- **12 automated tests** covering cleaning rules, leakage, metric consistency, Tableau relationship keys and the app
 
 ---
 
 ## Quick start
 
 ```bash
-git clone https://github.com/<you>/student-performance-analytics.git
+git clone https://github.com/MAYANK1976/student-performance-analytics.git
 cd student-performance-analytics
 
 python -m venv .venv
@@ -54,7 +55,7 @@ python -m venv .venv
 # source .venv/bin/activate       # macOS / Linux
 
 pip install -r requirements.txt
-python run_pipeline.py            # ~10 s: data → clean → EDA → models → Power BI tables
+python run_pipeline.py            # ~10 s: data → clean → EDA → models → Tableau tables
 streamlit run app/streamlit_app.py
 pytest                            # 12 tests
 ```
@@ -82,15 +83,15 @@ student-performance-analytics/
 │   ├── clustering.py            # KMeans segmentation
 │   ├── regression.py            # score prediction + semester trend slopes
 │   ├── classification.py        # pass/fail models, metrics, importance, fairness
-│   └── export.py                # Power BI star schema + model card
-├── app/streamlit_app.py         # live dashboard
-├── powerbi/
-│   ├── POWERBI_GUIDE.md         # page-by-page build instructions
-│   ├── dax_measures.dax         # all DAX measures
-│   └── theme.json               # report theme
+│   └── export.py                # Tableau data model + model card
+├── app/streamlit_app.py         # interactive dashboard
+├── tableau/
+│   ├── TABLEAU_GUIDE.md         # step-by-step dashboard build instructions
+│   └── Student_Performance_Dashboard.twbx   # the Tableau workbook
 ├── data/raw/ · data/processed/  # raw and cleaned CSV
-├── outputs/powerbi/             # 15 CSV tables for Power BI
+├── outputs/tableau/             # 15 CSV tables for Tableau
 ├── reports/figures/             # 10 PNG figures used in the report
+├── report/                      # project report (.docx + .pdf)
 ├── models/                      # trained models (.joblib) + model_card.json
 └── tests/test_pipeline.py
 ```
@@ -167,20 +168,20 @@ The polynomial model adds 91 interaction terms (13 → 104 inputs) for no gain, 
 
 ---
 
-## Power BI
+## Tableau dashboards
 
 1. Run the pipeline.
-2. Follow **[`powerbi/POWERBI_GUIDE.md`](powerbi/POWERBI_GUIDE.md)**. It covers loading the 15 tables, relationships, DAX, the theme, and the 4 report pages plus drillthrough and tooltip pages.
-3. Check that the `Model Accuracy` card shows **83.5 %** with no filters. It must match the pipeline.
+2. Follow **[`tableau/TABLEAU_GUIDE.md`](tableau/TABLEAU_GUIDE.md)**. It covers the data model (relationships), calculated fields, about 20 worksheets, 5 dashboards with filters and a drill-down action, and a story.
+3. Check that **Model Accuracy** shows **83.5 %** with no filters. It must match the pipeline.
+4. Tableau's own linear trend lines confirm the Python trend slopes (Computer Science ≈ +1.35, Mechanical ≈ −2.03 marks per semester).
 
-## Deploy the live demo (free, ~5 minutes)
+## Run the dashboard
 
-1. Push this repo to GitHub. Keep `outputs/` and `models/` committed so the app starts instantly.
-2. Go to **share.streamlit.io** → **Create app** → choose the repo, branch `main`, main file `app/streamlit_app.py`.
-3. Click **Deploy**, then paste the URL at the top of this README.
-
-If the cloud machine has a different scikit-learn version, the app retrains the models
-automatically on first launch (~10 s).
+```bash
+streamlit run app/streamlit_app.py
+```
+It opens at http://localhost:8501. The trained models and Tableau tables are committed, so the
+app starts instantly; if your scikit-learn version differs, it retrains the models on first launch (~10 s).
 
 ## Tests
 ```bash
@@ -188,7 +189,7 @@ pytest -q
 ```
 The tests check that cleaning removes duplicates, fixes types and never imputes the target;
 that no leaked feature is used; that probabilities are out-of-fold; that the reported
-accuracy equals the dashboard's DAX accuracy; that every Power BI relationship key is valid;
+accuracy equals the Tableau calculated-field accuracy; that every Tableau relationship key is valid;
 that segments are ordered; that the What-If model responds sensibly; and that the app runs
 without errors.
 
@@ -198,4 +199,4 @@ without errors.
 - Next steps: LMS activity features, SHAP explanations per student, semester-ahead forecasting, scheduled retraining.
 
 ## Tech stack
-Python 3 · pandas · NumPy · scikit-learn · matplotlib · seaborn · Streamlit · Plotly · Power BI Desktop · DAX · pytest
+Python 3 · pandas · NumPy · scikit-learn · matplotlib · seaborn · Streamlit · Plotly · Tableau · pytest
