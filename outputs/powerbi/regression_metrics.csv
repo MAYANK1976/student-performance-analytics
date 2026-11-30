@@ -1,0 +1,5 @@
+Model,Evaluation,R2,MAE,RMSE
+Linear Regression,Holdout test (20% of students),0.6413,5.7635,7.3201
+Linear Regression,5-fold grouped CV (all rows),0.7016,5.8148,7.258
+Polynomial Regression (deg 2),Holdout test (20% of students),0.6404,5.8134,7.3298
+Polynomial Regression (deg 2),5-fold grouped CV (all rows),0.7002,5.8019,7.2747

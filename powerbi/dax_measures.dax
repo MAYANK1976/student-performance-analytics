@@ -1,0 +1,104 @@
+// =====================================================================
+//  Student Performance Analytics - DAX measures
+//  Create a blank table called _Measures (Home > Enter data > OK) and add
+//  each measure below with Modeling > New measure. Table names match the
+//  CSV file names in outputs/powerbi/.
+// =====================================================================
+
+// ---------- Core KPIs ----------
+Total Students = DISTINCTCOUNT ( fact_student_semester[Student_ID] )
+
+Total Records = COUNTROWS ( fact_student_semester )
+
+Avg Final Score = AVERAGE ( fact_student_semester[Final_Score] )
+
+Avg Attendance % = AVERAGE ( fact_student_semester[Attendance_Pct] ) / 100
+// format as Percentage, 1 decimal
+
+Pass Count =
+CALCULATE ( [Total Records], fact_student_semester[Pass_Fail] = "Pass" )
+
+Fail Count =
+CALCULATE ( [Total Records], fact_student_semester[Pass_Fail] = "Fail" )
+
+Pass Rate % = DIVIDE ( [Pass Count], [Total Records] )
+// format as Percentage, 1 decimal
+
+// ---------- Risk / prediction ----------
+High Risk Count =
+CALCULATE ( [Total Records], fact_student_semester[Risk_Band] = "High" )
+
+High Risk % = DIVIDE ( [High Risk Count], [Total Records] )
+
+Avg Pass Probability = AVERAGE ( fact_student_semester[pass_prob] )
+// format as Percentage; used in the gauge (min 0, max 1, target 0.75)
+
+Correct Predictions =
+CALCULATE ( [Total Records], fact_student_semester[Prediction_Correct] = "Correct" )
+
+Model Accuracy = DIVIDE ( [Correct Predictions], [Total Records] )
+// equals the 5-fold CV accuracy in model_metrics.csv when no filter is applied
+
+Fails Caught =
+CALCULATE (
+    [Total Records],
+    fact_student_semester[Pass_Fail] = "Fail",
+    fact_student_semester[Predicted_Pass_Fail] = "Fail"
+)
+
+Recall (Fail) = DIVIDE ( [Fails Caught], [Fail Count] )
+// share of students who actually failed that the model flagged in advance
+
+Precision (Fail) =
+DIVIDE (
+    [Fails Caught],
+    CALCULATE ( [Total Records], fact_student_semester[Predicted_Pass_Fail] = "Fail" )
+)
+
+F1 (Fail) =
+DIVIDE ( 2 * [Precision (Fail)] * [Recall (Fail)], [Precision (Fail)] + [Recall (Fail)] )
+
+ROC AUC (CV) =
+CALCULATE (
+    MAX ( model_metrics_long[Value] ),
+    model_metrics_long[Metric] = "ROC_AUC",
+    model_metrics_long[Selected] = "Yes",
+    model_metrics_long[Evaluation] = "5-fold grouped CV (all rows)"
+)
+
+Selected Model =
+CALCULATE ( MAX ( model_metrics_long[Model] ), model_metrics_long[Selected] = "Yes" )
+
+// ---------- Trend ----------
+Score Change vs Previous Semester =
+VAR _sem = SELECTEDVALUE ( fact_student_semester[Semester] )
+VAR _prev =
+    CALCULATE ( [Avg Final Score], fact_student_semester[Semester] = _sem - 1 )
+RETURN
+    IF ( NOT ISBLANK ( _prev ), [Avg Final Score] - _prev )
+// format "+0.0;-0.0;0.0"; use in a table with Semester on rows
+
+Avg Predicted Score = AVERAGE ( fact_student_semester[Predicted_Score] )
+
+// ---------- Dynamic titles ----------
+Selected Department Label =
+IF (
+    ISFILTERED ( dim_department[Department] ),
+    CONCATENATEX ( VALUES ( dim_department[Department] ), dim_department[Department], ", " ),
+    "All departments"
+)
+
+Overview Title = "Academic Performance - " & [Selected Department Label]
+
+Watch List Title =
+"At-risk watch list (" & FORMAT ( [High Risk Count], "#,0" ) & " high-risk records)"
+
+// ---------- Conditional formatting helpers ----------
+Pass Rate Colour =
+SWITCH (
+    TRUE (),
+    [Pass Rate %] >= 0.85, "#2E7D6B",
+    [Pass Rate %] >= 0.70, "#E0A458",
+    "#C8553D"
+)
+// Format visual > Bars > Colour > fx > Field value > Pass Rate Colour

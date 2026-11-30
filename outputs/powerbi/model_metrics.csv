@@ -1,0 +1,5 @@
+Model,Evaluation,Accuracy,Precision_Fail,Recall_Fail,F1_Fail,Macro_F1,ROC_AUC,Selected
+Logistic Regression,Holdout test (20% of students),0.8193,0.5282,0.7979,0.6356,0.7577,0.8952,Yes
+Logistic Regression,5-fold grouped CV (all rows),0.835,0.533,0.847,0.6543,0.773,0.9226,Yes
+Random Forest,Holdout test (20% of students),0.8298,0.5489,0.7766,0.6432,0.7657,0.8847,No
+Random Forest,5-fold grouped CV (all rows),0.8464,0.5582,0.7991,0.6573,0.7791,0.9083,No

@@ -1,0 +1,25 @@
+Model,Evaluation,Selected,Metric,Value
+Logistic Regression,Holdout test (20% of students),Yes,Accuracy,0.8193
+Logistic Regression,5-fold grouped CV (all rows),Yes,Accuracy,0.835
+Random Forest,Holdout test (20% of students),No,Accuracy,0.8298
+Random Forest,5-fold grouped CV (all rows),No,Accuracy,0.8464
+Logistic Regression,Holdout test (20% of students),Yes,Precision_Fail,0.5282
+Logistic Regression,5-fold grouped CV (all rows),Yes,Precision_Fail,0.533
+Random Forest,Holdout test (20% of students),No,Precision_Fail,0.5489
+Random Forest,5-fold grouped CV (all rows),No,Precision_Fail,0.5582
+Logistic Regression,Holdout test (20% of students),Yes,Recall_Fail,0.7979
+Logistic Regression,5-fold grouped CV (all rows),Yes,Recall_Fail,0.847
+Random Forest,Holdout test (20% of students),No,Recall_Fail,0.7766
+Random Forest,5-fold grouped CV (all rows),No,Recall_Fail,0.7991
+Logistic Regression,Holdout test (20% of students),Yes,F1_Fail,0.6356
+Logistic Regression,5-fold grouped CV (all rows),Yes,F1_Fail,0.6543
+Random Forest,Holdout test (20% of students),No,F1_Fail,0.6432
+Random Forest,5-fold grouped CV (all rows),No,F1_Fail,0.6573
+Logistic Regression,Holdout test (20% of students),Yes,Macro_F1,0.7577
+Logistic Regression,5-fold grouped CV (all rows),Yes,Macro_F1,0.773
+Random Forest,Holdout test (20% of students),No,Macro_F1,0.7657
+Random Forest,5-fold grouped CV (all rows),No,Macro_F1,0.7791
+Logistic Regression,Holdout test (20% of students),Yes,ROC_AUC,0.8952
+Logistic Regression,5-fold grouped CV (all rows),Yes,ROC_AUC,0.9226
+Random Forest,Holdout test (20% of students),No,ROC_AUC,0.8847
+Random Forest,5-fold grouped CV (all rows),No,ROC_AUC,0.9083

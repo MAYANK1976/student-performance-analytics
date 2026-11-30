@@ -1,0 +1,10 @@
+Feature,Importance,Std
+Internal_Marks_1,0.0521,0.0098
+Attendance_Pct,0.051,0.0118
+Dept_Code,0.0491,0.0079
+Study_Hours,0.029,0.0089
+Internal_Marks_2,0.0127,0.0037
+Assignment_Score,0.0072,0.0034
+Backlog_Count,0.0033,0.0029
+Semester,0.0011,0.0009
+Previous_GPA,-0.0006,0.0008

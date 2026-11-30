@@ -1,0 +1,95 @@
+{
+  "generated_on": "2026-11-30",
+  "python": "3.13.1",
+  "scikit_learn": "1.9.1",
+  "rows": 2376,
+  "students": 600,
+  "pass_mark": 40,
+  "features": [
+    "Attendance_Pct",
+    "Internal_Marks_1",
+    "Internal_Marks_2",
+    "Assignment_Score",
+    "Study_Hours",
+    "Previous_GPA",
+    "Backlog_Count",
+    "Semester",
+    "Dept_Code"
+  ],
+  "classification": [
+    {
+      "Model": "Logistic Regression",
+      "Evaluation": "Holdout test (20% of students)",
+      "Accuracy": 0.8193,
+      "Precision_Fail": 0.5282,
+      "Recall_Fail": 0.7979,
+      "F1_Fail": 0.6356,
+      "Macro_F1": 0.7577,
+      "ROC_AUC": 0.8952,
+      "Selected": "Yes"
+    },
+    {
+      "Model": "Logistic Regression",
+      "Evaluation": "5-fold grouped CV (all rows)",
+      "Accuracy": 0.835,
+      "Precision_Fail": 0.533,
+      "Recall_Fail": 0.847,
+      "F1_Fail": 0.6543,
+      "Macro_F1": 0.773,
+      "ROC_AUC": 0.9226,
+      "Selected": "Yes"
+    },
+    {
+      "Model": "Random Forest",
+      "Evaluation": "Holdout test (20% of students)",
+      "Accuracy": 0.8298,
+      "Precision_Fail": 0.5489,
+      "Recall_Fail": 0.7766,
+      "F1_Fail": 0.6432,
+      "Macro_F1": 0.7657,
+      "ROC_AUC": 0.8847,
+      "Selected": "No"
+    },
+    {
+      "Model": "Random Forest",
+      "Evaluation": "5-fold grouped CV (all rows)",
+      "Accuracy": 0.8464,
+      "Precision_Fail": 0.5582,
+      "Recall_Fail": 0.7991,
+      "F1_Fail": 0.6573,
+      "Macro_F1": 0.7791,
+      "ROC_AUC": 0.9083,
+      "Selected": "No"
+    }
+  ],
+  "regression": [
+    {
+      "Model": "Linear Regression",
+      "Evaluation": "Holdout test (20% of students)",
+      "R2": 0.6413,
+      "MAE": 5.7635,
+      "RMSE": 7.3201
+    },
+    {
+      "Model": "Linear Regression",
+      "Evaluation": "5-fold grouped CV (all rows)",
+      "R2": 0.7016,
+      "MAE": 5.8148,
+      "RMSE": 7.258
+    },
+    {
+      "Model": "Polynomial Regression (deg 2)",
+      "Evaluation": "Holdout test (20% of students)",
+      "R2": 0.6404,
+      "MAE": 5.8134,
+      "RMSE": 7.3298
+    },
+    {
+      "Model": "Polynomial Regression (deg 2)",
+      "Evaluation": "5-fold grouped CV (all rows)",
+      "R2": 0.7002,
+      "MAE": 5.8019,
+      "RMSE": 7.2747
+    }
+  ]
+}

@@ -1,0 +1,601 @@
+Student_ID,Dept_Code,Department,Gender,Mentor_ID,Latest_Semester,Latest_Segment,Latest_Pass_Prob,Latest_Risk_Band,Semesters_Recorded,Avg_Final_Score,Fails_Total
+S1286,IT,Information Technology,Male,IT-F01,3,Borderline,0.0496,High,3,46.2,1
+S1529,ME,Mechanical,Female,ME-F04,3,Borderline,0.2228,High,3,42.37,1
+S1317,IT,Information Technology,Male,IT-F04,3,Borderline,0.913,Low,3,61.4,0
+S1502,CE,Civil,Male,CE-F03,3,Borderline,0.8585,Low,3,54.07,0
+S1338,ME,Mechanical,Male,ME-F01,3,At-Risk,0.0107,High,3,29.8,3
+S1120,ECE,Electronics & Communication,Female,ECE-F03,3,High Achiever,0.9858,Low,3,58.17,0
+S1070,IT,Information Technology,Male,IT-F03,3,High Achiever,0.9302,Low,3,56.17,0
+S1176,CSE,Computer Science,Female,CSE-F04,3,Borderline,0.398,High,3,47.93,1
+S1600,ECE,Electronics & Communication,Female,ECE-F01,4,High Achiever,0.9183,Low,4,54.62,0
+S1599,CE,Civil,Male,CE-F05,4,At-Risk,0.2456,High,4,52.58,1
+S1005,CSE,Computer Science,Female,CSE-F02,4,Borderline,0.7762,Low,4,55.38,0
+S1006,CE,Civil,Female,CE-F02,4,High Achiever,0.9956,Low,4,61.3,0
+S1007,ME,Mechanical,Female,ME-F05,4,At-Risk,0.1481,High,4,32.42,4
+S1008,ME,Mechanical,Male,ME-F03,4,At-Risk,0.0154,High,4,27.7,3
+S1003,CE,Civil,Female,CE-F02,4,High Achiever,0.9905,Low,4,64.18,0
+S1004,ECE,Electronics & Communication,Female,ECE-F01,4,High Achiever,0.9932,Low,4,70.8,0
+S1595,CSE,Computer Science,Female,CSE-F01,4,Borderline,0.9491,Low,4,62.88,0
+S1596,CSE,Computer Science,Male,CSE-F02,4,High Achiever,0.9975,Low,4,66.72,0
+S1597,ME,Mechanical,Male,ME-F02,4,Borderline,0.7909,Low,4,49.62,0
+S1445,CSE,Computer Science,Male,CSE-F02,4,High Achiever,0.9736,Low,4,57.6,0
+S1446,ME,Mechanical,Male,ME-F03,4,At-Risk,0.1577,High,4,36.12,3
+S1447,CE,Civil,Male,CE-F04,4,High Achiever,0.9913,Low,4,53.47,0
+S1448,ECE,Electronics & Communication,Female,ECE-F02,4,Borderline,0.9299,Low,4,57.7,0
+S1441,CE,Civil,Male,CE-F04,4,High Achiever,0.9656,Low,4,57.32,0
+S1442,CSE,Computer Science,Female,CSE-F03,4,Borderline,0.9562,Low,4,61.72,0
+S1443,ME,Mechanical,Female,ME-F01,4,Borderline,0.5594,Medium,4,46.03,0
+S1444,CSE,Computer Science,Female,CSE-F03,4,High Achiever,0.9862,Low,4,62.1,0
+S1437,CSE,Computer Science,Male,CSE-F05,4,Borderline,0.5949,Medium,4,51.98,0
+S1438,ECE,Electronics & Communication,Male,ECE-F05,4,High Achiever,0.9865,Low,4,55.4,0
+S1439,ME,Mechanical,Male,ME-F03,4,High Achiever,0.9191,Low,4,54.7,0
+S1452,CE,Civil,Male,CE-F01,4,High Achiever,0.9601,Low,4,55.88,0
+S1053,ME,Mechanical,Female,ME-F02,4,At-Risk,0.0712,High,4,27.72,4
+S1054,ECE,Electronics & Communication,Male,ECE-F05,4,Borderline,0.4858,High,4,45.95,0
+S1055,ME,Mechanical,Female,ME-F03,4,Borderline,0.0789,High,4,44.35,1
+S1056,ME,Mechanical,Male,ME-F01,4,High Achiever,0.6785,Medium,4,55.6,0
+S1440,ECE,Electronics & Communication,Male,ECE-F04,4,Borderline,0.1998,High,4,50.38,0
+S1057,IT,Information Technology,Female,IT-F01,4,At-Risk,0.2045,High,4,34.6,3
+S1058,ECE,Electronics & Communication,Male,ECE-F02,4,High Achiever,0.9986,Low,4,73.15,0
+S1059,CSE,Computer Science,Female,CSE-F04,4,High Achiever,0.9995,Low,4,64.9,0
+S1060,CSE,Computer Science,Male,CSE-F03,4,High Achiever,0.9922,Low,4,64.0,0
+S1433,ECE,Electronics & Communication,Male,ECE-F05,4,Borderline,0.7815,Low,4,55.47,1
+S1434,ME,Mechanical,Female,ME-F01,4,At-Risk,0.4195,High,4,39.8,2
+S1435,CSE,Computer Science,Male,CSE-F03,4,High Achiever,0.9896,Low,4,63.88,0
+S1436,CSE,Computer Science,Female,CSE-F03,4,At-Risk,0.3119,High,4,39.5,2
+S1429,CSE,Computer Science,Female,CSE-F01,4,Borderline,0.7335,Medium,4,45.5,0
+S1430,ME,Mechanical,Male,ME-F02,4,Borderline,0.34,High,4,42.8,1
+S1455,CSE,Computer Science,Male,CSE-F05,4,High Achiever,0.9855,Low,4,51.85,0
+S1456,CSE,Computer Science,Female,CSE-F04,4,Borderline,0.3538,High,4,47.1,0
+S1449,CSE,Computer Science,Unknown,CSE-F02,4,High Achiever,0.9982,Low,4,63.3,0
+S1450,ECE,Electronics & Communication,Male,ECE-F05,4,High Achiever,0.9713,Low,4,60.8,0
+S1451,CSE,Computer Science,Female,CSE-F02,4,At-Risk,0.1297,High,4,46.6,1
+S1431,CE,Civil,Male,CE-F04,4,High Achiever,0.8851,Low,4,58.05,0
+S1432,ME,Mechanical,Female,ME-F02,4,At-Risk,0.0423,High,4,36.05,3
+S1425,ECE,Electronics & Communication,Female,ECE-F04,4,Borderline,0.8527,Low,4,53.2,0
+S1426,ME,Mechanical,Male,ME-F03,4,Borderline,0.6799,Medium,4,45.25,1
+S1427,CSE,Computer Science,Female,CSE-F02,4,At-Risk,0.298,High,4,42.28,1
+S1428,ME,Mechanical,Male,ME-F02,4,At-Risk,0.0027,High,4,30.82,4
+S1061,ECE,Electronics & Communication,Male,ECE-F02,4,At-Risk,0.1083,High,4,35.1,3
+S1062,IT,Information Technology,Female,IT-F03,4,High Achiever,0.977,Low,4,59.05,0
+S1063,ECE,Electronics & Communication,Male,ECE-F05,4,High Achiever,0.9971,Low,4,65.95,0
+S1064,ME,Mechanical,Male,ME-F03,4,High Achiever,0.784,Low,4,45.38,1
+S1457,CE,Civil,Female,CE-F05,4,High Achiever,0.9552,Low,4,54.85,0
+S1458,IT,Information Technology,Male,IT-F03,4,Borderline,0.8409,Low,4,47.65,1
+S1459,ME,Mechanical,Male,ME-F02,4,High Achiever,0.7773,Low,4,55.98,0
+S1460,ECE,Electronics & Communication,Female,ECE-F05,4,Borderline,0.5374,Medium,4,56.55,0
+S1453,ME,Mechanical,Male,ME-F04,4,High Achiever,0.9983,Low,4,59.92,0
+S1454,CSE,Computer Science,Male,CSE-F04,4,At-Risk,0.1709,High,4,37.32,2
+S1421,ECE,Electronics & Communication,Female,ECE-F05,4,At-Risk,0.1935,High,4,39.28,3
+S1422,CSE,Computer Science,Female,CSE-F03,4,At-Risk,0.2294,High,4,41.95,1
+S1423,CSE,Computer Science,Female,CSE-F01,4,At-Risk,0.0935,High,4,27.95,4
+S1424,CSE,Computer Science,Male,CSE-F03,4,Borderline,0.8962,Low,4,53.25,0
+S1417,CSE,Computer Science,Female,CSE-F02,4,High Achiever,0.9979,Low,4,80.55,0
+S1418,ME,Mechanical,Female,ME-F02,4,Borderline,0.4247,High,4,43.97,1
+S1419,CSE,Computer Science,Male,CSE-F03,4,Borderline,0.1718,High,4,49.55,0
+S1420,CE,Civil,Male,CE-F05,4,At-Risk,0.0986,High,4,38.7,2
+S1413,CSE,Computer Science,Male,CSE-F02,4,High Achiever,0.9819,Low,4,58.12,0
+S1414,CE,Civil,Female,CE-F05,4,High Achiever,0.979,Low,3,66.73,0
+S1415,CSE,Computer Science,Male,CSE-F05,4,At-Risk,0.3599,High,4,38.58,2
+S1464,IT,Information Technology,Female,IT-F05,4,High Achiever,0.9993,Low,4,71.85,0
+S1049,ECE,Electronics & Communication,Female,ECE-F03,4,Borderline,0.4457,High,4,51.38,0
+S1050,CSE,Computer Science,Male,CSE-F03,4,Borderline,0.8348,Low,4,49.77,0
+S1051,CSE,Computer Science,Male,CSE-F04,4,At-Risk,0.0977,High,4,41.03,2
+S1052,CSE,Computer Science,Female,CSE-F04,4,At-Risk,0.381,High,3,40.57,1
+S1416,CSE,Computer Science,Male,CSE-F05,4,Borderline,0.9427,Low,4,59.52,0
+S1065,ECE,Electronics & Communication,Male,ECE-F01,4,Borderline,0.8551,Low,4,52.87,0
+S1066,ECE,Electronics & Communication,Female,ECE-F01,4,Borderline,0.8959,Low,4,56.1,0
+S1067,ECE,Electronics & Communication,Female,ECE-F03,4,Borderline,0.8493,Low,4,56.6,0
+S1068,IT,Information Technology,Female,IT-F03,4,At-Risk,0.5698,Medium,4,43.48,1
+S1409,CSE,Computer Science,Female,CSE-F03,4,Borderline,0.9379,Low,4,57.42,0
+S1410,CE,Civil,Male,CE-F05,4,Borderline,0.7175,Medium,4,53.02,0
+S1411,ECE,Electronics & Communication,Female,ECE-F05,4,Borderline,0.5894,Medium,4,47.6,1
+S1412,ECE,Electronics & Communication,Female,ECE-F05,4,At-Risk,0.2427,High,4,41.75,2
+S1405,CE,Civil,Female,CE-F02,4,Borderline,0.7475,Medium,4,51.18,0
+S1467,ECE,Electronics & Communication,Male,ECE-F05,4,At-Risk,0.4494,High,4,40.22,1
+S1468,CE,Civil,Female,CE-F04,4,At-Risk,0.0447,High,4,28.55,4
+S1461,ECE,Electronics & Communication,Female,ECE-F02,4,Borderline,0.618,Medium,4,43.75,1
+S1462,CSE,Computer Science,Female,CSE-F02,4,High Achiever,0.9888,Low,4,65.73,0
+S1463,CE,Civil,Male,CE-F05,4,At-Risk,0.0751,High,4,30.72,3
+S1406,CE,Civil,Male,CE-F01,4,At-Risk,0.0504,High,4,34.25,3
+S1407,CSE,Computer Science,Female,CSE-F02,4,Borderline,0.8632,Low,4,52.55,0
+S1408,ME,Mechanical,Male,ME-F05,4,Borderline,0.18,High,4,38.52,2
+S1401,IT,Information Technology,Male,IT-F01,4,Borderline,0.9497,Low,4,47.35,1
+S1402,CE,Civil,Male,CE-F02,4,Borderline,0.8629,Low,4,49.88,0
+S1403,ME,Mechanical,Male,ME-F01,4,High Achiever,0.8604,Low,4,56.65,0
+S1404,CSE,Computer Science,Male,CSE-F03,4,Borderline,0.3514,High,4,48.7,0
+S1069,CSE,Computer Science,Male,CSE-F05,4,At-Risk,0.0663,High,4,30.25,3
+S1071,CSE,Computer Science,Male,CSE-F04,4,High Achiever,0.9938,Low,4,61.58,0
+S1072,IT,Information Technology,Male,IT-F03,4,Borderline,0.3451,High,4,53.1,0
+S1073,CE,Civil,Female,CE-F02,4,High Achiever,0.9769,Low,4,55.8,0
+S1469,CSE,Computer Science,Male,CSE-F01,4,Borderline,0.7222,Medium,4,53.0,0
+S1470,ECE,Electronics & Communication,Male,ECE-F04,4,Borderline,0.8067,Low,4,62.75,0
+S1471,IT,Information Technology,Female,IT-F01,4,Borderline,0.5276,Medium,4,43.9,1
+S1472,IT,Information Technology,Female,IT-F05,4,High Achiever,0.9972,Low,4,59.25,0
+S1465,ECE,Electronics & Communication,Male,ECE-F02,4,High Achiever,0.972,Low,4,61.95,0
+S1466,ECE,Electronics & Communication,Female,ECE-F04,4,High Achiever,0.9813,Low,4,62.45,0
+S1397,ME,Mechanical,Female,ME-F03,4,At-Risk,0.2678,High,4,34.12,3
+S1398,CSE,Computer Science,Male,CSE-F03,4,Borderline,0.8237,Low,4,52.08,0
+S1399,IT,Information Technology,Female,IT-F02,4,High Achiever,0.96,Low,4,48.2,0
+S1400,IT,Information Technology,Male,IT-F04,4,Borderline,0.7988,Low,4,50.68,0
+S1393,ECE,Electronics & Communication,Female,ECE-F02,4,Borderline,0.6206,Medium,4,42.3,2
+S1394,ECE,Electronics & Communication,Male,ECE-F05,4,Borderline,0.781,Low,4,54.35,1
+S1395,CSE,Computer Science,Female,CSE-F05,4,High Achiever,0.9847,Low,4,62.65,0
+S1396,IT,Information Technology,Male,IT-F05,4,Borderline,0.4885,High,4,51.05,0
+S1389,CSE,Computer Science,Male,CSE-F04,4,Borderline,0.4806,High,4,54.25,0
+S1390,CE,Civil,Female,CE-F04,4,At-Risk,0.1886,High,4,44.32,1
+S1391,ECE,Electronics & Communication,Female,ECE-F01,4,At-Risk,0.1548,High,4,34.9,2
+S1476,IT,Information Technology,Male,IT-F03,4,Borderline,0.575,Medium,3,48.93,0
+S1477,IT,Information Technology,Male,IT-F02,4,Borderline,0.9482,Low,4,50.08,0
+S1045,ME,Mechanical,Female,ME-F01,4,High Achiever,0.9851,Low,4,62.0,0
+S1046,ME,Mechanical,Female,ME-F03,4,High Achiever,0.9024,Low,4,52.0,0
+S1047,IT,Information Technology,Male,IT-F01,4,Borderline,0.8515,Low,4,53.3,0
+S1048,CSE,Computer Science,Male,CSE-F04,4,At-Risk,0.2545,High,4,33.7,3
+S1392,CSE,Computer Science,Female,CSE-F02,4,Borderline,0.9805,Low,4,56.12,0
+S1074,CSE,Computer Science,Female,CSE-F04,4,Borderline,0.9301,Low,4,53.75,0
+S1075,CSE,Computer Science,Female,CSE-F04,4,High Achiever,0.9977,Low,4,63.32,0
+S1076,CSE,Computer Science,Male,CSE-F04,4,High Achiever,0.9941,Low,4,54.88,1
+S1077,CSE,Computer Science,Female,CSE-F01,4,High Achiever,0.9841,Low,4,58.9,0
+S1385,IT,Information Technology,Male,IT-F03,4,Borderline,0.9097,Low,4,59.03,0
+S1386,CE,Civil,Female,CE-F04,4,Borderline,0.7855,Low,4,52.95,0
+S1387,ME,Mechanical,Male,ME-F05,4,At-Risk,0.0168,High,4,28.7,4
+S1388,CE,Civil,Male,CE-F02,4,High Achiever,0.901,Low,4,50.75,0
+S1381,ECE,Electronics & Communication,Female,ECE-F03,4,High Achiever,0.9199,Low,4,56.7,0
+S1479,ECE,Electronics & Communication,Female,ECE-F02,4,At-Risk,0.0002,High,4,16.48,4
+S1480,IT,Information Technology,Male,IT-F04,4,High Achiever,0.9943,Low,4,65.42,0
+S1481,IT,Information Technology,Male,IT-F01,4,Borderline,0.7983,Low,4,49.45,1
+S1473,CSE,Computer Science,Male,CSE-F01,4,At-Risk,0.5514,Medium,4,44.82,1
+S1474,CSE,Computer Science,Female,CSE-F05,4,High Achiever,0.9918,Low,4,67.05,0
+S1475,CSE,Computer Science,Female,CSE-F01,4,Borderline,0.772,Low,4,53.32,0
+S1382,CE,Civil,Female,CE-F01,4,Borderline,0.8642,Low,4,51.85,0
+S1383,ME,Mechanical,Female,ME-F01,4,At-Risk,0.0027,High,4,26.52,3
+S1384,IT,Information Technology,Male,IT-F01,4,Borderline,0.7331,Medium,4,59.38,0
+S1377,CE,Civil,Male,CE-F03,4,Borderline,0.7278,Medium,4,44.98,1
+S1378,IT,Information Technology,Male,IT-F03,4,High Achiever,0.964,Low,4,61.85,0
+S1379,IT,Information Technology,Male,IT-F04,4,High Achiever,0.9972,Low,4,72.35,0
+S1380,ME,Mechanical,Male,ME-F04,4,High Achiever,0.6394,Medium,4,48.15,1
+S1078,ECE,Electronics & Communication,Male,ECE-F04,4,Borderline,0.2201,High,4,41.47,1
+S1079,ECE,Electronics & Communication,Male,ECE-F02,4,High Achiever,0.9952,Low,4,71.25,0
+S1080,ME,Mechanical,Male,ME-F04,4,At-Risk,0.0082,High,4,28.65,3
+S1081,ECE,Electronics & Communication,Male,ECE-F04,4,Borderline,0.8877,Low,4,46.5,1
+S1482,CSE,Computer Science,Female,CSE-F03,4,Borderline,0.6908,Medium,4,54.22,0
+S1483,ECE,Electronics & Communication,Female,ECE-F05,4,At-Risk,0.1556,High,4,35.28,3
+S1484,IT,Information Technology,Female,IT-F05,4,Borderline,0.8783,Low,4,55.88,1
+S1485,CSE,Computer Science,Female,CSE-F02,4,Borderline,0.9675,Low,4,58.22,0
+S1478,ECE,Electronics & Communication,Male,ECE-F05,4,Borderline,0.8914,Low,4,48.65,1
+S1373,IT,Information Technology,Male,IT-F03,4,High Achiever,0.9948,Low,4,64.7,0
+S1374,IT,Information Technology,Female,IT-F03,4,At-Risk,0.4718,High,4,43.75,1
+S1375,CSE,Computer Science,Male,CSE-F05,4,Borderline,0.93,Low,4,54.9,0
+S1376,CSE,Computer Science,Female,CSE-F04,4,High Achiever,0.9997,Low,4,73.32,0
+S1369,IT,Information Technology,Male,IT-F05,4,Borderline,0.9133,Low,4,56.35,0
+S1370,CE,Civil,Male,CE-F05,4,Borderline,0.4721,High,4,44.98,1
+S1371,ME,Mechanical,Male,ME-F03,4,High Achiever,0.8452,Low,4,47.88,1
+S1372,CSE,Computer Science,Male,CSE-F05,4,Borderline,0.7337,Medium,4,52.55,0
+S1365,ECE,Electronics & Communication,Female,ECE-F03,4,At-Risk,0.2276,High,4,41.85,1
+S1366,IT,Information Technology,Male,IT-F01,4,High Achiever,0.9903,Low,4,60.08,0
+S1367,ME,Mechanical,Female,ME-F02,4,Borderline,0.6586,Medium,4,55.98,0
+S1489,ECE,Electronics & Communication,Male,ECE-F03,4,High Achiever,0.9628,Low,4,57.92,0
+S1041,IT,Information Technology,Female,IT-F05,4,Borderline,0.8631,Low,4,48.45,0
+S1042,ME,Mechanical,Female,ME-F04,4,At-Risk,0.0077,High,4,20.7,4
+S1043,ME,Mechanical,Male,ME-F01,4,At-Risk,0.0293,High,4,33.3,2
+S1044,IT,Information Technology,Male,IT-F05,4,At-Risk,0.4854,High,4,37.15,3
+S1368,ECE,Electronics & Communication,Male,ECE-F03,4,High Achiever,0.9962,Low,4,72.98,0
+S1082,IT,Information Technology,Male,IT-F04,4,At-Risk,0.0471,High,4,28.65,4
+S1083,ME,Mechanical,Male,ME-F05,4,Borderline,0.3245,High,4,37.67,2
+S1084,CSE,Computer Science,Male,CSE-F03,4,At-Risk,0.0497,High,4,28.88,4
+S1085,CSE,Computer Science,Female,CSE-F01,4,Borderline,0.9428,Low,4,58.15,0
+S1361,CE,Civil,Male,CE-F05,4,At-Risk,0.5026,Medium,4,44.45,1
+S1362,CSE,Computer Science,Male,CSE-F02,4,High Achiever,0.9909,Low,4,65.58,0
+S1363,CSE,Computer Science,Male,CSE-F04,4,High Achiever,0.9994,Low,4,76.15,0
+S1364,CSE,Computer Science,Male,CSE-F05,4,Borderline,0.7359,Medium,4,50.18,1
+S1357,ME,Mechanical,Female,ME-F04,4,At-Risk,0.1807,High,4,40.2,2
+S1491,ME,Mechanical,Male,ME-F04,4,High Achiever,0.8002,Low,4,53.85,0
+S1492,ECE,Electronics & Communication,Female,ECE-F02,4,At-Risk,0.0082,High,4,30.08,4
+S1493,ECE,Electronics & Communication,Male,ECE-F02,4,High Achiever,0.96,Low,4,61.0,0
+S1486,IT,Information Technology,Female,IT-F02,4,High Achiever,0.9906,Low,4,62.38,0
+S1487,IT,Information Technology,Female,IT-F03,4,Borderline,0.1951,High,4,43.62,1
+S1488,CSE,Computer Science,Female,CSE-F03,4,High Achiever,0.9967,Low,4,68.45,0
+S1358,ME,Mechanical,Male,ME-F04,4,At-Risk,0.0044,High,4,22.52,4
+S1359,IT,Information Technology,Male,IT-F05,4,Borderline,0.6796,Medium,4,47.47,0
+S1360,ECE,Electronics & Communication,Male,ECE-F01,4,Borderline,0.4115,High,4,50.6,0
+S1353,ECE,Electronics & Communication,Male,ECE-F05,4,Borderline,0.3156,High,4,51.02,0
+S1354,ECE,Electronics & Communication,Male,ECE-F04,4,High Achiever,0.9834,Low,4,59.05,0
+S1355,IT,Information Technology,Female,IT-F04,4,At-Risk,0.6079,Medium,4,44.78,2
+S1356,ECE,Electronics & Communication,Female,ECE-F05,4,At-Risk,0.0214,High,4,36.17,3
+S1086,CSE,Computer Science,Male,CSE-F04,4,At-Risk,0.3262,High,4,43.88,1
+S1087,ME,Mechanical,Male,ME-F04,4,High Achiever,0.8343,Low,4,52.32,1
+S1088,IT,Information Technology,Female,IT-F01,4,High Achiever,0.9846,Low,4,64.28,0
+S1089,CSE,Computer Science,Female,CSE-F01,4,Borderline,0.7138,Medium,4,49.72,0
+S1494,IT,Information Technology,Male,IT-F05,4,Borderline,0.6075,Medium,4,45.58,0
+S1495,ME,Mechanical,Female,ME-F04,4,High Achiever,0.907,Low,4,59.53,0
+S1496,ECE,Electronics & Communication,Male,ECE-F02,4,High Achiever,0.9518,Low,3,59.07,0
+S1497,IT,Information Technology,Male,IT-F05,4,High Achiever,0.987,Low,4,50.62,0
+S1490,ECE,Electronics & Communication,Male,ECE-F01,4,At-Risk,0.0693,High,4,32.28,3
+S1349,ECE,Electronics & Communication,Female,ECE-F02,4,High Achiever,0.9927,Low,4,66.88,0
+S1350,CSE,Computer Science,Male,CSE-F03,4,At-Risk,0.1513,High,4,45.0,1
+S1351,ECE,Electronics & Communication,Male,ECE-F01,4,At-Risk,0.1857,High,4,31.4,3
+S1352,CSE,Computer Science,Male,CSE-F03,4,Borderline,0.9731,Low,4,56.02,0
+S1345,ME,Mechanical,Male,ME-F05,4,High Achiever,0.8933,Low,4,56.03,0
+S1346,ME,Mechanical,Male,ME-F02,4,High Achiever,0.7873,Low,4,47.47,2
+S1347,CE,Civil,Female,CE-F02,4,High Achiever,0.9564,Low,4,52.65,0
+S1348,CSE,Computer Science,Female,CSE-F01,4,High Achiever,0.9865,Low,4,65.15,0
+S1341,CSE,Computer Science,Male,CSE-F02,4,Borderline,0.9557,Low,4,56.42,0
+S1342,CE,Civil,Female,CE-F01,4,Borderline,0.6156,Medium,4,52.47,0
+S1343,ME,Mechanical,Male,ME-F04,4,At-Risk,0.03,High,4,41.35,2
+S1501,ME,Mechanical,Male,ME-F01,4,High Achiever,0.8672,Low,4,54.42,0
+S1037,CSE,Computer Science,Female,CSE-F05,4,Borderline,0.7804,Low,4,45.08,1
+S1038,IT,Information Technology,Female,IT-F03,4,Borderline,0.8947,Low,4,55.0,1
+S1039,CSE,Computer Science,Female,CSE-F03,4,Borderline,0.8045,Low,4,55.7,0
+S1040,ECE,Electronics & Communication,Female,ECE-F02,4,At-Risk,0.2531,High,4,45.2,2
+S1344,ECE,Electronics & Communication,Male,ECE-F03,4,Borderline,0.6839,Medium,4,48.35,1
+S1090,ECE,Electronics & Communication,Male,ECE-F02,4,Borderline,0.861,Low,4,63.92,0
+S1091,CSE,Computer Science,Male,CSE-F05,4,Borderline,0.8939,Low,4,51.58,1
+S1092,ECE,Electronics & Communication,Female,ECE-F03,4,Borderline,0.5282,Medium,4,52.88,0
+S1093,IT,Information Technology,Male,IT-F05,4,High Achiever,0.9639,Low,4,60.58,0
+S1337,CSE,Computer Science,Female,CSE-F02,4,Borderline,0.8339,Low,4,56.88,0
+S1339,CSE,Computer Science,Female,CSE-F04,4,High Achiever,0.9717,Low,4,62.55,0
+S1340,CE,Civil,Male,CE-F01,4,High Achiever,0.915,Low,4,58.75,0
+S1333,ECE,Electronics & Communication,Unknown,ECE-F02,4,High Achiever,0.9905,Low,4,57.58,1
+S1504,ECE,Electronics & Communication,Female,ECE-F05,4,High Achiever,0.9119,Low,4,54.52,0
+S1505,ECE,Electronics & Communication,Male,ECE-F02,4,At-Risk,0.1245,High,4,35.05,4
+S1498,ECE,Electronics & Communication,Female,ECE-F02,4,At-Risk,0.2896,High,4,41.28,1
+S1499,IT,Information Technology,Female,IT-F03,4,Borderline,0.7542,Low,4,55.22,0
+S1500,ECE,Electronics & Communication,Male,ECE-F02,4,High Achiever,0.9989,Low,3,72.3,0
+S1334,CE,Civil,Female,CE-F01,4,At-Risk,0.2259,High,4,42.58,2
+S1335,CSE,Computer Science,Female,CSE-F02,4,Borderline,0.7452,Medium,4,45.7,1
+S1336,ECE,Electronics & Communication,Male,ECE-F05,4,Borderline,0.3956,High,4,48.03,2
+S1329,ECE,Electronics & Communication,Female,ECE-F05,4,Borderline,0.4716,High,4,43.6,2
+S1330,CSE,Computer Science,Female,CSE-F01,4,Borderline,0.6991,Medium,4,50.03,1
+S1331,ME,Mechanical,Male,ME-F01,4,At-Risk,0.4425,High,4,40.78,2
+S1332,CSE,Computer Science,Male,CSE-F05,4,Borderline,0.8782,Low,4,56.02,0
+S1094,IT,Information Technology,Male,IT-F05,4,High Achiever,0.9864,Low,4,57.9,0
+S1095,IT,Information Technology,Female,IT-F03,4,High Achiever,0.9974,Low,4,66.62,0
+S1096,ECE,Electronics & Communication,Male,ECE-F04,4,At-Risk,0.2335,High,4,40.72,2
+S1097,IT,Information Technology,Female,IT-F02,4,High Achiever,0.9963,Low,4,64.32,0
+S1506,ME,Mechanical,Female,ME-F05,4,At-Risk,0.0683,High,4,41.2,2
+S1507,IT,Information Technology,Male,IT-F04,4,High Achiever,0.9606,Low,4,49.48,1
+S1508,ME,Mechanical,Male,ME-F01,4,At-Risk,0.023,High,4,23.4,4
+S1509,IT,Information Technology,Female,IT-F04,4,High Achiever,0.9288,Low,4,54.48,0
+S1503,CE,Civil,Female,CE-F03,4,Borderline,0.8902,Low,4,56.75,0
+S1325,ME,Mechanical,Male,ME-F02,4,Borderline,0.2229,High,4,52.78,0
+S1326,ECE,Electronics & Communication,Male,ECE-F04,4,Borderline,0.818,Low,4,54.42,0
+S1327,ME,Mechanical,Male,ME-F05,4,Borderline,0.2317,High,4,43.32,1
+S1328,ECE,Electronics & Communication,Female,ECE-F05,4,Borderline,0.7032,Medium,4,47.1,0
+S1321,CE,Civil,Male,CE-F02,4,High Achiever,0.9917,Low,4,66.28,0
+S1322,IT,Information Technology,Female,IT-F03,4,Borderline,0.7453,Medium,4,47.8,1
+S1323,IT,Information Technology,Female,IT-F01,4,Borderline,0.7778,Low,4,57.45,0
+S1324,ECE,Electronics & Communication,Male,ECE-F04,4,At-Risk,0.1165,High,4,41.85,1
+S1316,IT,Information Technology,Female,IT-F03,4,High Achiever,0.9963,Low,4,58.55,0
+S1318,ECE,Electronics & Communication,Male,ECE-F04,4,High Achiever,0.9785,Low,3,61.5,0
+S1319,CSE,Computer Science,Male,CSE-F03,4,Borderline,0.6982,Medium,4,53.75,1
+S1513,CSE,Computer Science,Female,CSE-F02,4,Borderline,0.9685,Low,4,58.55,0
+S1033,IT,Information Technology,Male,IT-F01,4,Borderline,0.4609,High,4,51.72,0
+S1034,IT,Information Technology,Male,IT-F05,4,Borderline,0.5275,Medium,4,53.25,0
+S1035,IT,Information Technology,Male,IT-F05,4,High Achiever,0.9865,Low,4,62.08,0
+S1036,CSE,Computer Science,Male,CSE-F04,4,At-Risk,0.475,High,4,45.38,2
+S1320,CE,Civil,Male,CE-F05,4,High Achiever,0.9588,Low,4,46.7,1
+S1098,CSE,Computer Science,Female,CSE-F01,4,Borderline,0.3666,High,4,52.58,0
+S1099,CSE,Computer Science,Female,CSE-F02,4,High Achiever,0.9995,Low,4,61.42,0
+S1100,CE,Civil,Male,CE-F03,4,High Achiever,0.9676,Low,4,48.98,1
+S1101,CE,Civil,Male,CE-F01,4,High Achiever,0.9218,Low,4,54.88,0
+S1312,IT,Information Technology,Female,IT-F05,4,Borderline,0.6196,Medium,4,47.32,1
+S1313,CSE,Computer Science,Female,CSE-F02,4,High Achiever,0.9802,Low,4,63.92,0
+S1314,IT,Information Technology,Female,IT-F01,4,At-Risk,0.493,High,4,43.8,2
+S1315,IT,Information Technology,Female,IT-F04,4,At-Risk,0.0606,High,4,29.88,4
+S1308,ECE,Electronics & Communication,Male,ECE-F01,4,Borderline,0.6982,Medium,4,57.72,0
+S1309,CSE,Computer Science,Male,CSE-F03,4,At-Risk,0.2424,High,4,44.08,1
+S1516,CSE,Computer Science,Male,CSE-F03,4,Borderline,0.7091,Medium,4,42.52,0
+S1517,IT,Information Technology,Male,IT-F02,4,Borderline,0.851,Low,4,51.75,1
+S1510,CSE,Computer Science,Male,CSE-F03,4,High Achiever,0.9983,Low,4,62.68,0
+S1511,CSE,Computer Science,Male,CSE-F02,4,Borderline,0.9694,Low,4,50.22,0
+S1512,ME,Mechanical,Male,ME-F03,4,At-Risk,0.0004,High,4,13.1,4
+S1310,CSE,Computer Science,Male,CSE-F04,4,At-Risk,0.0747,High,4,39.0,3
+S1311,IT,Information Technology,Female,IT-F01,4,Borderline,0.697,Medium,4,50.8,0
+S1304,ECE,Electronics & Communication,Male,ECE-F02,4,At-Risk,0.048,High,4,33.35,3
+S1305,CE,Civil,Female,CE-F03,4,Borderline,0.5827,Medium,4,46.48,0
+S1306,IT,Information Technology,Female,IT-F01,4,Borderline,0.3753,High,4,48.28,0
+S1307,IT,Information Technology,Male,IT-F04,4,Borderline,0.904,Low,4,59.48,0
+S1102,ECE,Electronics & Communication,Male,ECE-F02,4,Borderline,0.7945,Low,4,54.2,0
+S1103,CSE,Computer Science,Male,CSE-F01,4,Borderline,0.2639,High,4,50.18,0
+S1104,CE,Civil,Female,CE-F04,4,High Achiever,0.9913,Low,4,57.45,0
+S1105,ME,Mechanical,Male,ME-F05,4,High Achiever,0.9531,Low,4,47.88,0
+S1300,ECE,Electronics & Communication,Male,ECE-F03,4,High Achiever,0.959,Low,4,61.98,0
+S1518,ME,Mechanical,Female,ME-F02,4,Borderline,0.2288,High,4,43.22,2
+S1519,CSE,Computer Science,Male,CSE-F03,4,High Achiever,0.9818,Low,4,59.4,0
+S1520,ME,Mechanical,Female,ME-F03,4,High Achiever,0.9732,Low,4,62.42,0
+S1521,CE,Civil,Female,CE-F02,4,Borderline,0.7322,Medium,4,54.8,0
+S1514,CSE,Computer Science,Female,CSE-F04,4,High Achiever,0.9987,Low,4,70.8,0
+S1515,IT,Information Technology,Female,IT-F03,4,Borderline,0.8764,Low,4,53.75,0
+S1301,ME,Mechanical,Male,ME-F04,4,High Achiever,0.6654,Medium,4,43.38,1
+S1302,CSE,Computer Science,Male,CSE-F04,4,Borderline,0.8668,Low,4,53.92,0
+S1303,ECE,Electronics & Communication,Unknown,ECE-F02,4,Borderline,0.7937,Low,4,47.52,1
+S1296,CE,Civil,Female,CE-F04,4,Borderline,0.0691,High,4,45.8,1
+S1297,CE,Civil,Male,CE-F01,4,At-Risk,0.7568,Low,4,42.12,2
+S1298,ME,Mechanical,Male,ME-F04,4,High Achiever,0.9247,Low,4,51.05,0
+S1299,ME,Mechanical,Male,ME-F02,4,At-Risk,0.0299,High,4,37.75,3
+S1292,CSE,Computer Science,Female,CSE-F01,4,Borderline,0.952,Low,4,62.9,0
+S1293,CE,Civil,Male,CE-F05,4,High Achiever,0.9905,Low,4,60.08,0
+S1294,CSE,Computer Science,Male,CSE-F04,4,At-Risk,0.2515,High,3,41.77,1
+S1525,CSE,Computer Science,Male,CSE-F01,4,High Achiever,0.9908,Low,4,62.03,0
+S1029,CSE,Computer Science,Male,CSE-F05,4,Borderline,0.9381,Low,4,61.08,0
+S1030,ECE,Electronics & Communication,Female,ECE-F04,4,High Achiever,0.942,Low,4,58.32,0
+S1031,ME,Mechanical,Female,ME-F02,4,High Achiever,0.8674,Low,4,50.12,0
+S1032,CE,Civil,Female,CE-F04,4,High Achiever,0.9864,Low,4,65.53,0
+S1295,ME,Mechanical,Female,ME-F04,4,High Achiever,0.737,Medium,4,47.78,1
+S1106,ME,Mechanical,Male,ME-F05,4,High Achiever,0.9264,Low,4,47.45,1
+S1107,IT,Information Technology,Female,IT-F02,4,High Achiever,0.9992,Low,4,66.5,0
+S1108,CSE,Computer Science,Female,CSE-F03,4,High Achiever,0.9868,Low,4,62.45,0
+S1109,CSE,Computer Science,Male,CSE-F05,4,Borderline,0.6017,Medium,4,49.85,0
+S1288,IT,Information Technology,Male,IT-F02,4,Borderline,0.9484,Low,4,56.28,0
+S1289,ECE,Electronics & Communication,Male,ECE-F02,4,High Achiever,0.9921,Low,4,62.78,0
+S1290,CSE,Computer Science,Female,CSE-F03,4,High Achiever,0.9984,Low,4,66.7,0
+S1291,ME,Mechanical,Male,ME-F05,4,High Achiever,0.9774,Low,4,62.6,0
+S1284,CSE,Computer Science,Male,CSE-F04,4,High Achiever,0.996,Low,4,66.38,0
+S1285,ECE,Electronics & Communication,Male,ECE-F05,4,Borderline,0.8742,Low,4,48.42,1
+S1287,CSE,Computer Science,Male,CSE-F02,4,Borderline,0.9358,Low,4,55.95,1
+S1280,CE,Civil,Female,CE-F05,4,High Achiever,0.9798,Low,4,59.38,0
+S1281,CSE,Computer Science,Male,CSE-F02,4,At-Risk,0.4662,High,4,45.05,1
+S1282,CSE,Computer Science,Female,CSE-F02,4,Borderline,0.9457,Low,4,47.18,1
+S1528,CE,Civil,Female,CE-F05,4,Borderline,0.7309,Medium,4,55.3,0
+S1530,IT,Information Technology,Female,IT-F04,4,Borderline,0.6146,Medium,4,49.3,0
+S1522,IT,Information Technology,Male,IT-F03,4,High Achiever,0.9728,Low,4,51.72,0
+S1523,CSE,Computer Science,Female,CSE-F02,4,Borderline,0.9509,Low,4,49.62,0
+S1524,ECE,Electronics & Communication,Male,ECE-F03,4,High Achiever,0.985,Low,4,61.72,0
+S1283,CSE,Computer Science,Female,CSE-F03,4,High Achiever,0.9987,Low,4,75.0,0
+S1110,CE,Civil,Male,CE-F03,4,Borderline,0.223,High,4,47.12,0
+S1111,IT,Information Technology,Female,IT-F02,4,Borderline,0.339,High,4,49.08,0
+S1112,CSE,Computer Science,Female,CSE-F02,4,Borderline,0.8225,Low,4,59.47,0
+S1113,IT,Information Technology,Female,IT-F04,4,Borderline,0.9372,Low,4,59.95,0
+S1276,IT,Information Technology,Female,IT-F03,4,High Achiever,0.9308,Low,4,67.85,0
+S1277,IT,Information Technology,Male,IT-F01,4,High Achiever,0.9834,Low,4,50.15,0
+S1278,ECE,Electronics & Communication,Male,ECE-F04,4,High Achiever,0.9602,Low,4,58.88,0
+S1279,CE,Civil,Female,CE-F04,4,Borderline,0.4555,High,4,45.95,1
+S1272,CSE,Computer Science,Male,CSE-F02,4,Borderline,0.9183,Low,4,56.98,0
+S1531,ECE,Electronics & Communication,Female,ECE-F01,4,Borderline,0.5232,Medium,4,46.15,0
+S1532,ME,Mechanical,Male,ME-F02,4,High Achiever,0.9622,Low,4,57.32,0
+S1533,IT,Information Technology,Male,IT-F04,4,High Achiever,0.9969,Low,4,71.4,0
+S1534,ECE,Electronics & Communication,Female,ECE-F05,4,High Achiever,0.9769,Low,4,71.47,0
+S1526,IT,Information Technology,Male,IT-F03,4,Borderline,0.704,Medium,4,52.58,1
+S1527,CE,Civil,Male,CE-F04,4,Borderline,0.7701,Low,4,49.08,0
+S1273,CSE,Computer Science,Female,CSE-F03,4,Borderline,0.6686,Medium,4,47.3,1
+S1274,ECE,Electronics & Communication,Male,ECE-F03,4,At-Risk,0.1019,High,4,37.55,2
+S1275,ECE,Electronics & Communication,Female,ECE-F02,4,At-Risk,0.1333,High,4,44.02,1
+S1268,CSE,Computer Science,Female,CSE-F01,4,At-Risk,0.3473,High,4,44.12,1
+S1269,CSE,Computer Science,Male,CSE-F04,4,Borderline,0.9367,Low,4,51.68,0
+S1270,CSE,Computer Science,Male,CSE-F02,4,Borderline,0.2556,High,4,46.62,0
+S1537,ECE,Electronics & Communication,Male,ECE-F02,4,At-Risk,0.1659,High,4,36.22,2
+S1538,CSE,Computer Science,Male,CSE-F01,4,At-Risk,0.6885,Medium,4,43.1,1
+S1025,ME,Mechanical,Female,ME-F01,4,Borderline,0.3967,High,4,43.68,1
+S1026,CSE,Computer Science,Male,CSE-F01,4,Borderline,0.978,Low,4,49.72,0
+S1027,IT,Information Technology,Female,IT-F01,4,High Achiever,0.9894,Low,4,56.92,0
+S1028,CSE,Computer Science,Male,CSE-F04,4,High Achiever,0.9833,Low,4,62.45,0
+S1271,CSE,Computer Science,Female,CSE-F05,4,High Achiever,0.9955,Low,4,57.55,0
+S1114,ECE,Electronics & Communication,Female,ECE-F03,4,High Achiever,0.9991,Low,4,61.3,0
+S1115,CSE,Computer Science,Female,CSE-F05,4,High Achiever,0.9968,Low,4,66.75,0
+S1116,CE,Civil,Male,CE-F05,4,At-Risk,0.1624,High,4,32.9,4
+S1117,ME,Mechanical,Male,ME-F01,4,High Achiever,0.9743,Low,4,60.85,0
+S1264,CSE,Computer Science,Male,CSE-F02,4,Borderline,0.8976,Low,4,45.48,0
+S1265,CE,Civil,Male,CE-F01,4,High Achiever,0.9734,Low,4,58.55,0
+S1266,CSE,Computer Science,Female,CSE-F05,4,Borderline,0.9274,Low,4,56.82,0
+S1267,CSE,Computer Science,Female,CSE-F03,4,High Achiever,0.9928,Low,4,60.05,0
+S1260,ECE,Electronics & Communication,Male,ECE-F02,4,High Achiever,0.9752,Low,4,61.48,0
+S1540,ME,Mechanical,Female,ME-F03,4,At-Risk,0.0028,High,4,23.15,4
+S1541,CE,Civil,Male,CE-F04,4,High Achiever,0.8863,Low,4,54.62,0
+S1542,ECE,Electronics & Communication,Female,ECE-F02,4,High Achiever,0.9983,Low,4,63.68,0
+S1535,CSE,Computer Science,Female,CSE-F03,4,At-Risk,0.1297,High,3,40.6,1
+S1536,CSE,Computer Science,Male,CSE-F05,4,Borderline,0.5636,Medium,4,49.32,1
+S1261,CSE,Computer Science,Female,CSE-F01,4,Borderline,0.6712,Medium,4,49.45,0
+S1262,ME,Mechanical,Female,ME-F03,4,At-Risk,0.005,High,4,25.75,4
+S1263,IT,Information Technology,Female,IT-F05,4,High Achiever,0.9964,Low,4,63.42,0
+S1256,ME,Mechanical,Male,ME-F03,4,High Achiever,0.9082,Low,4,41.75,2
+S1257,ME,Mechanical,Female,ME-F03,4,Borderline,0.3857,High,4,40.8,1
+S1258,CSE,Computer Science,Female,CSE-F02,4,Borderline,0.9653,Low,4,48.35,0
+S1259,CSE,Computer Science,Male,CSE-F05,4,High Achiever,0.9952,Low,4,64.8,0
+S1118,ME,Mechanical,Male,ME-F04,4,At-Risk,0.0426,High,4,37.67,2
+S1119,IT,Information Technology,Female,IT-F02,4,At-Risk,0.0504,High,4,34.15,3
+S1121,ECE,Electronics & Communication,Male,ECE-F02,4,At-Risk,0.3712,High,4,40.55,1
+S1252,CE,Civil,Male,CE-F03,4,Borderline,0.6268,Medium,4,41.8,2
+S1253,IT,Information Technology,Female,IT-F02,4,High Achiever,0.9988,Low,4,73.38,0
+S1254,CSE,Computer Science,Female,CSE-F03,4,High Achiever,0.9753,Low,4,61.52,0
+S1255,CSE,Computer Science,Male,CSE-F01,4,High Achiever,0.9996,Low,4,68.82,0
+S1248,IT,Information Technology,Female,IT-F02,4,High Achiever,0.9999,Low,4,74.8,0
+S1249,IT,Information Technology,Male,IT-F02,4,At-Risk,0.1734,High,4,43.12,1
+S1543,ME,Mechanical,Female,ME-F04,4,High Achiever,0.9782,Low,4,48.5,0
+S1544,CE,Civil,Female,CE-F04,4,Borderline,0.8791,Low,4,51.32,1
+S1545,CSE,Computer Science,Male,CSE-F02,4,High Achiever,0.9954,Low,4,67.5,0
+S1546,IT,Information Technology,Male,IT-F02,4,Borderline,0.9033,Low,4,55.08,0
+S1539,CSE,Computer Science,Male,CSE-F01,4,At-Risk,0.2024,High,4,41.8,1
+S1250,IT,Information Technology,Female,IT-F01,4,High Achiever,0.9955,Low,4,69.0,0
+S1251,ECE,Electronics & Communication,Male,ECE-F05,4,High Achiever,0.9996,Low,4,67.3,0
+S1244,ECE,Electronics & Communication,Male,ECE-F03,4,Borderline,0.926,Low,4,51.02,0
+S1245,ECE,Electronics & Communication,Male,ECE-F01,4,High Achiever,0.9892,Low,4,54.4,0
+S1246,CE,Civil,Female,CE-F04,4,High Achiever,0.9434,Low,4,56.38,0
+S1247,ECE,Electronics & Communication,Male,ECE-F01,4,At-Risk,0.0379,High,4,36.1,2
+S1122,ECE,Electronics & Communication,Male,ECE-F02,4,High Achiever,0.9273,Low,4,50.1,1
+S1123,CSE,Computer Science,Male,CSE-F02,4,At-Risk,0.2981,High,4,44.28,1
+S1124,IT,Information Technology,Female,IT-F01,4,High Achiever,0.973,Low,4,60.68,0
+S1125,CSE,Computer Science,Male,CSE-F04,4,High Achiever,0.9948,Low,4,64.05,0
+S1549,ME,Mechanical,Male,ME-F01,4,High Achiever,0.9839,Low,4,55.88,0
+S1550,IT,Information Technology,Female,IT-F02,4,High Achiever,0.9538,Low,4,54.38,0
+S1021,ME,Mechanical,Female,ME-F01,4,High Achiever,0.8643,Low,4,50.32,0
+S1022,IT,Information Technology,Male,IT-F05,4,Borderline,0.7521,Low,4,43.88,1
+S1023,CE,Civil,Female,CE-F05,4,High Achiever,0.9726,Low,4,65.72,0
+S1024,CE,Civil,Male,CE-F04,4,Borderline,0.5904,Medium,4,43.22,0
+S1240,CSE,Computer Science,Male,CSE-F01,4,High Achiever,0.9906,Low,4,56.72,0
+S1241,ME,Mechanical,Unknown,ME-F01,4,At-Risk,0.0163,High,4,33.02,2
+S1242,ME,Mechanical,Female,ME-F05,4,High Achiever,0.9115,Low,4,53.3,0
+S1243,CSE,Computer Science,Male,CSE-F05,4,High Achiever,0.9913,Low,4,59.5,0
+S1236,ME,Mechanical,Male,ME-F04,4,Borderline,0.2778,High,3,43.63,0
+S1237,IT,Information Technology,Female,IT-F03,4,High Achiever,0.9628,Low,4,61.6,0
+S1238,ME,Mechanical,Female,ME-F04,4,Borderline,0.0916,High,4,36.2,2
+S1239,CSE,Computer Science,Male,CSE-F03,4,High Achiever,0.987,Low,4,58.55,0
+S1126,IT,Information Technology,Male,IT-F01,4,High Achiever,0.9886,Low,4,69.55,0
+S1127,IT,Information Technology,Male,IT-F02,4,High Achiever,0.9951,Low,4,58.4,0
+S1128,CSE,Computer Science,Male,CSE-F01,4,Borderline,0.9282,Low,4,53.42,0
+S1552,CSE,Computer Science,Female,CSE-F03,4,Borderline,0.8624,Low,4,55.32,0
+S1553,CSE,Computer Science,Male,CSE-F01,4,Borderline,0.8558,Low,4,56.05,0
+S1554,CE,Civil,Male,CE-F05,4,High Achiever,0.9277,Low,4,47.88,1
+S1547,IT,Information Technology,Female,IT-F04,4,High Achiever,0.9532,Low,4,51.2,0
+S1548,CSE,Computer Science,Female,CSE-F04,4,At-Risk,0.1856,High,4,41.2,2
+S1129,CSE,Computer Science,Male,CSE-F01,4,Borderline,0.5761,Medium,3,52.93,0
+S1232,IT,Information Technology,Male,IT-F04,4,High Achiever,0.9993,Low,4,68.38,0
+S1233,CE,Civil,Male,CE-F03,4,Borderline,0.7908,Low,4,59.28,0
+S1234,ECE,Electronics & Communication,Female,ECE-F04,4,Borderline,0.5476,Medium,4,45.38,0
+S1235,CE,Civil,Female,CE-F04,4,High Achiever,0.9706,Low,4,59.4,0
+S1228,ECE,Electronics & Communication,Male,ECE-F05,4,High Achiever,0.9964,Low,4,66.3,0
+S1229,ECE,Electronics & Communication,Female,ECE-F05,4,At-Risk,0.5094,Medium,4,37.75,3
+S1230,CSE,Computer Science,Male,CSE-F05,4,High Achiever,0.9938,Low,4,59.08,0
+S1231,CSE,Computer Science,Female,CSE-F02,4,At-Risk,0.1221,High,4,42.42,2
+S1224,CE,Civil,Female,CE-F01,4,At-Risk,0.1407,High,4,35.03,3
+S1225,CSE,Computer Science,Female,CSE-F05,4,Borderline,0.8843,Low,4,58.65,0
+S1555,CSE,Computer Science,Male,CSE-F02,4,High Achiever,0.9989,Low,4,76.03,0
+S1556,CSE,Computer Science,Male,CSE-F02,4,At-Risk,0.1185,High,4,40.78,3
+S1557,CSE,Computer Science,Male,CSE-F01,4,High Achiever,0.9967,Low,4,61.27,0
+S1558,IT,Information Technology,Male,IT-F05,4,Borderline,0.6346,Medium,4,53.95,0
+S1551,IT,Information Technology,Male,IT-F03,4,Borderline,0.7897,Low,4,52.48,0
+S1226,CE,Civil,Male,CE-F05,4,At-Risk,0.0165,High,4,29.83,4
+S1227,CSE,Computer Science,Female,CSE-F01,4,Borderline,0.8194,Low,4,52.2,0
+S1220,IT,Information Technology,Male,IT-F04,4,Borderline,0.7301,Medium,4,61.6,0
+S1221,IT,Information Technology,Male,IT-F02,4,At-Risk,0.0727,High,4,40.8,1
+S1222,IT,Information Technology,Female,IT-F05,4,Borderline,0.8969,Low,4,45.55,0
+S1223,ECE,Electronics & Communication,Male,ECE-F03,4,High Achiever,0.9574,Low,4,61.7,0
+S1130,ECE,Electronics & Communication,Male,ECE-F02,4,At-Risk,0.0146,High,4,18.08,4
+S1131,CSE,Computer Science,Male,CSE-F05,4,High Achiever,0.9909,Low,4,63.65,0
+S1132,CE,Civil,Unknown,CE-F05,4,Borderline,0.4783,High,4,52.55,0
+S1133,ECE,Electronics & Communication,Male,ECE-F02,4,At-Risk,0.1143,High,4,29.2,4
+S1561,CSE,Computer Science,Male,CSE-F03,4,Borderline,0.8337,Low,4,50.68,0
+S1562,CSE,Computer Science,Female,CSE-F05,4,High Achiever,0.9864,Low,4,62.48,0
+S1017,ECE,Electronics & Communication,Female,ECE-F04,4,High Achiever,0.9731,Low,4,51.42,0
+S1018,CSE,Computer Science,Male,CSE-F04,4,High Achiever,0.986,Low,4,63.03,0
+S1019,ME,Mechanical,Male,ME-F05,4,At-Risk,0.0009,High,4,13.73,4
+S1020,ECE,Electronics & Communication,Male,ECE-F01,4,Borderline,0.5821,Medium,4,57.75,0
+S1216,ME,Mechanical,Female,ME-F03,4,High Achiever,0.8513,Low,4,56.48,0
+S1217,CSE,Computer Science,Female,CSE-F05,4,High Achiever,0.9978,Low,4,67.7,0
+S1218,CSE,Computer Science,Male,CSE-F02,4,At-Risk,0.0091,High,4,20.2,4
+S1219,CE,Civil,Female,CE-F04,4,Borderline,0.3223,High,4,45.62,1
+S1212,ECE,Electronics & Communication,Male,ECE-F02,4,High Achiever,0.9965,Low,4,60.12,0
+S1213,CSE,Computer Science,Female,CSE-F02,4,Borderline,0.7068,Medium,4,51.23,1
+S1564,ECE,Electronics & Communication,Male,ECE-F01,4,High Achiever,0.9693,Low,4,58.95,0
+S1565,ECE,Electronics & Communication,Male,ECE-F05,4,Borderline,0.8871,Low,4,55.72,0
+S1566,ECE,Electronics & Communication,Female,ECE-F05,4,Borderline,0.7331,Medium,4,52.25,0
+S1559,ECE,Electronics & Communication,Male,ECE-F02,4,High Achiever,0.9138,Low,4,55.53,0
+S1560,IT,Information Technology,Female,IT-F05,4,High Achiever,0.9992,Low,4,70.32,0
+S1214,ME,Mechanical,Female,ME-F01,4,Borderline,0.6665,Medium,4,50.28,0
+S1215,ME,Mechanical,Male,ME-F02,4,High Achiever,0.9812,Low,4,52.12,0
+S1207,CSE,Computer Science,Female,CSE-F01,4,Borderline,0.484,High,4,47.08,1
+S1208,ECE,Electronics & Communication,Male,ECE-F02,4,High Achiever,0.9407,Low,3,50.57,0
+S1209,CSE,Computer Science,Male,CSE-F05,4,Borderline,0.9536,Low,4,59.75,0
+S1210,ECE,Electronics & Communication,Female,ECE-F03,4,Borderline,0.8121,Low,4,48.45,0
+S1211,ECE,Electronics & Communication,Male,ECE-F05,4,At-Risk,0.5367,Medium,4,37.07,1
+S1134,IT,Information Technology,Male,IT-F03,4,Borderline,0.6837,Medium,4,47.85,1
+S1135,ECE,Electronics & Communication,Male,ECE-F05,4,At-Risk,0.0625,High,4,39.82,2
+S1136,CSE,Computer Science,Female,CSE-F02,4,At-Risk,0.4496,High,4,36.08,3
+S1137,CE,Civil,Male,CE-F05,4,Borderline,0.6355,Medium,4,43.98,1
+S1203,ECE,Electronics & Communication,Female,ECE-F02,4,Borderline,0.6282,Medium,4,50.6,0
+S1567,ME,Mechanical,Female,ME-F03,4,At-Risk,0.0661,High,4,38.6,2
+S1568,CSE,Computer Science,Male,CSE-F01,4,At-Risk,0.4339,High,4,36.6,3
+S1569,IT,Information Technology,Female,IT-F05,4,High Achiever,0.9836,Low,4,55.82,0
+S1570,ECE,Electronics & Communication,Male,ECE-F02,4,At-Risk,0.0846,High,4,40.62,2
+S1563,ME,Mechanical,Female,ME-F01,4,At-Risk,0.0007,High,4,23.32,4
+S1204,CSE,Computer Science,Female,CSE-F05,4,High Achiever,0.9936,Low,4,70.38,0
+S1205,CSE,Computer Science,Male,CSE-F02,4,High Achiever,0.9747,Low,4,54.75,0
+S1206,CSE,Computer Science,Male,CSE-F01,4,High Achiever,0.9982,Low,4,68.92,0
+S1199,CSE,Computer Science,Female,CSE-F02,4,At-Risk,0.4853,High,4,45.72,0
+S1200,IT,Information Technology,Female,IT-F01,4,High Achiever,0.9893,Low,4,61.12,0
+S1201,ME,Mechanical,Female,ME-F04,4,Borderline,0.1376,High,4,39.95,2
+S1202,CE,Civil,Male,CE-F02,4,Borderline,0.812,Low,4,55.25,0
+S1195,CSE,Computer Science,Male,CSE-F04,4,Borderline,0.9351,Low,4,49.15,0
+S1196,CSE,Computer Science,Male,CSE-F03,4,High Achiever,0.9859,Low,4,50.95,0
+S1197,ECE,Electronics & Communication,Male,ECE-F05,4,Borderline,0.8917,Low,4,50.55,0
+S1573,IT,Information Technology,Male,IT-F05,4,High Achiever,0.9853,Low,4,61.08,0
+S1574,ME,Mechanical,Female,ME-F04,4,Borderline,0.5518,Medium,4,53.6,0
+S1013,ECE,Electronics & Communication,Female,ECE-F04,4,Borderline,0.0858,High,4,41.95,1
+S1014,ME,Mechanical,Female,ME-F01,4,Borderline,0.3507,High,4,48.03,1
+S1015,IT,Information Technology,Male,IT-F01,4,Borderline,0.4928,High,4,49.35,0
+S1016,CSE,Computer Science,Female,CSE-F01,4,High Achiever,0.9994,Low,4,71.7,0
+S1198,CE,Civil,Male,CE-F01,4,High Achiever,0.971,Low,4,55.05,0
+S1138,IT,Information Technology,Male,IT-F01,4,At-Risk,0.194,High,4,37.82,3
+S1139,ME,Mechanical,Male,ME-F02,4,High Achiever,0.949,Low,4,52.6,0
+S1140,CSE,Computer Science,Male,CSE-F02,4,High Achiever,0.992,Low,4,57.38,0
+S1141,IT,Information Technology,Male,IT-F01,4,High Achiever,0.9892,Low,4,52.55,0
+S1191,CE,Civil,Male,CE-F04,4,High Achiever,0.9944,Low,4,66.25,0
+S1192,CSE,Computer Science,Male,CSE-F04,4,Borderline,0.5593,Medium,4,51.22,0
+S1193,CSE,Computer Science,Male,CSE-F05,4,High Achiever,0.9829,Low,4,56.6,0
+S1194,ME,Mechanical,Male,ME-F03,4,At-Risk,0.2583,High,4,36.8,3
+S1187,IT,Information Technology,Female,IT-F04,4,High Achiever,0.9787,Low,4,58.25,0
+S1188,CSE,Computer Science,Male,CSE-F05,4,High Achiever,0.996,Low,4,68.97,0
+S1576,ECE,Electronics & Communication,Female,ECE-F03,4,High Achiever,0.9858,Low,4,65.4,0
+S1577,CE,Civil,Male,CE-F01,4,High Achiever,0.9899,Low,3,58.0,0
+S1578,ECE,Electronics & Communication,Male,ECE-F02,4,High Achiever,0.9969,Low,4,66.35,0
+S1571,IT,Information Technology,Male,IT-F05,4,Borderline,0.9131,Low,4,45.7,0
+S1572,ME,Mechanical,Female,ME-F05,4,Borderline,0.3705,High,4,53.1,0
+S1189,ME,Mechanical,Female,ME-F01,4,At-Risk,0.0049,High,3,14.27,3
+S1190,CSE,Computer Science,Female,CSE-F03,4,Borderline,0.804,Low,4,59.0,0
+S1183,ECE,Electronics & Communication,Male,ECE-F05,4,Borderline,0.5253,Medium,4,53.3,0
+S1184,IT,Information Technology,Female,IT-F01,4,At-Risk,0.2363,High,4,41.05,1
+S1185,ME,Mechanical,Female,ME-F03,4,Borderline,0.1657,High,3,41.03,1
+S1186,ECE,Electronics & Communication,Male,ECE-F05,4,High Achiever,0.9942,Low,4,62.58,0
+S1142,IT,Information Technology,Male,IT-F05,4,At-Risk,0.1394,High,4,27.58,4
+S1143,CE,Civil,Female,CE-F05,4,Borderline,0.6506,Medium,4,39.15,2
+S1144,ECE,Electronics & Communication,Male,ECE-F02,4,High Achiever,0.9923,Low,4,57.53,0
+S1145,IT,Information Technology,Male,IT-F05,4,At-Risk,0.0192,High,4,29.38,4
+S1179,CE,Civil,Female,CE-F03,4,Borderline,0.4956,High,4,49.95,0
+S1180,ME,Mechanical,Female,ME-F05,4,At-Risk,0.0086,High,4,26.78,3
+S1181,CE,Civil,Male,CE-F04,4,At-Risk,0.3738,High,4,38.98,3
+S1182,CE,Civil,Female,CE-F02,4,Borderline,0.7039,Medium,4,54.82,0
+S1175,CSE,Computer Science,Male,CSE-F04,4,High Achiever,0.9966,Low,4,66.85,0
+S1579,CE,Civil,Male,CE-F04,4,Borderline,0.0773,High,4,43.48,1
+S1580,IT,Information Technology,Male,IT-F05,4,At-Risk,0.1608,High,4,38.4,3
+S1581,IT,Information Technology,Female,IT-F03,4,High Achiever,0.9848,Low,4,63.08,0
+S1582,ECE,Electronics & Communication,Male,ECE-F04,4,At-Risk,0.0413,High,4,38.22,2
+S1575,CE,Civil,Male,CE-F04,4,Borderline,0.8246,Low,4,50.38,0
+S1177,IT,Information Technology,Female,IT-F04,4,At-Risk,0.114,High,4,38.28,3
+S1178,CE,Civil,Male,CE-F05,4,High Achiever,0.9369,Low,4,50.45,0
+S1171,CSE,Computer Science,Male,CSE-F04,4,Borderline,0.8272,Low,4,52.88,0
+S1172,ECE,Electronics & Communication,Male,ECE-F03,4,High Achiever,0.9999,Low,4,72.97,0
+S1173,CSE,Computer Science,Unknown,CSE-F01,4,High Achiever,0.9736,Low,4,61.65,0
+S1174,CE,Civil,Female,CE-F01,4,Borderline,0.6978,Medium,4,47.32,1
+S1146,CSE,Computer Science,Male,CSE-F04,4,Borderline,0.9281,Low,4,57.08,0
+S1147,IT,Information Technology,Male,IT-F05,4,At-Risk,0.4808,High,4,36.33,2
+S1148,ECE,Electronics & Communication,Male,ECE-F05,4,High Achiever,0.9243,Low,4,55.85,0
+S1149,IT,Information Technology,Female,IT-F03,4,High Achiever,0.9793,Low,4,58.28,0
+S1585,CE,Civil,Male,CE-F03,4,High Achiever,0.9579,Low,4,49.82,1
+S1586,ECE,Electronics & Communication,Female,ECE-F05,4,High Achiever,0.9992,Low,4,66.78,0
+S1009,CSE,Computer Science,Female,CSE-F01,4,Borderline,0.7861,Low,4,46.3,1
+S1010,IT,Information Technology,Male,IT-F01,4,Borderline,0.829,Low,4,56.27,0
+S1011,IT,Information Technology,Male,IT-F05,4,High Achiever,0.9824,Low,4,61.37,0
+S1012,CE,Civil,Female,CE-F05,4,At-Risk,0.3898,High,4,41.8,1
+S1167,ME,Mechanical,Male,ME-F04,4,At-Risk,0.0002,High,4,18.4,4
+S1168,ME,Mechanical,Male,ME-F02,4,At-Risk,0.0041,High,4,28.67,4
+S1169,IT,Information Technology,Male,IT-F04,4,High Achiever,0.9609,Low,4,57.62,0
+S1170,CE,Civil,Female,CE-F05,4,High Achiever,0.9938,Low,4,63.6,0
+S1162,CE,Civil,Male,CE-F05,4,High Achiever,0.8683,Low,3,53.5,0
+S1163,CSE,Computer Science,Male,CSE-F04,4,Borderline,0.5934,Medium,4,50.18,1
+S1588,IT,Information Technology,Female,IT-F02,4,Borderline,0.9105,Low,4,50.32,0
+S1589,CSE,Computer Science,Male,CSE-F02,4,Borderline,0.893,Low,4,54.38,0
+S1590,CSE,Computer Science,Female,CSE-F01,4,Borderline,0.9529,Low,4,64.22,0
+S1583,CSE,Computer Science,Male,CSE-F01,4,Borderline,0.791,Low,4,48.55,0
+S1584,IT,Information Technology,Male,IT-F03,4,High Achiever,0.9758,Low,4,59.82,0
+S1164,CSE,Computer Science,Male,CSE-F03,4,At-Risk,0.2553,High,3,36.23,3
+S1165,ECE,Electronics & Communication,Female,ECE-F05,4,High Achiever,0.9659,Low,4,56.4,0
+S1166,IT,Information Technology,Male,IT-F03,4,High Achiever,0.994,Low,4,62.28,0
+S1158,ECE,Electronics & Communication,Female,ECE-F01,4,Borderline,0.868,Low,4,46.18,1
+S1159,ME,Mechanical,Male,ME-F05,4,At-Risk,0.0513,High,4,33.17,3
+S1160,ME,Mechanical,Male,ME-F05,4,At-Risk,0.3254,High,4,36.95,3
+S1161,CSE,Computer Science,Female,CSE-F05,4,Borderline,0.9124,Low,4,50.52,1
+S1150,CSE,Computer Science,Female,CSE-F01,4,At-Risk,0.4314,High,4,38.55,3
+S1151,ME,Mechanical,Male,ME-F05,4,High Achiever,0.988,Low,4,57.58,0
+S1152,CE,Civil,Male,CE-F04,4,High Achiever,0.9192,Low,4,49.6,1
+S1153,CSE,Computer Science,Male,CSE-F05,4,Borderline,0.8218,Low,4,52.12,1
+S1591,CE,Civil,Male,CE-F03,4,Borderline,0.7972,Low,4,56.03,0
+S1592,IT,Information Technology,Male,IT-F04,4,Borderline,0.7525,Low,4,43.32,1
+S1593,IT,Information Technology,Female,IT-F05,4,High Achiever,0.9969,Low,4,60.9,0
+S1594,ECE,Electronics & Communication,Female,ECE-F05,4,High Achiever,0.9964,Low,4,72.8,0
+S1587,CSE,Computer Science,Male,CSE-F02,4,High Achiever,0.9878,Low,4,57.4,0
+S1154,ECE,Electronics & Communication,Male,ECE-F05,4,High Achiever,0.9891,Low,4,55.62,0
+S1155,CSE,Computer Science,Female,CSE-F01,4,At-Risk,0.1895,High,4,43.53,2
+S1156,ECE,Electronics & Communication,Male,ECE-F03,4,High Achiever,0.9341,Low,4,58.65,0
+S1157,CSE,Computer Science,Male,CSE-F01,4,Borderline,0.5903,Medium,4,43.12,0
+S1001,ME,Mechanical,Male,ME-F05,4,At-Risk,0.0183,High,4,30.57,4
+S1002,IT,Information Technology,Female,IT-F03,4,Borderline,0.6289,Medium,4,49.95,0
+S1598,ECE,Electronics & Communication,Female,ECE-F02,4,Borderline,0.6041,Medium,4,41.05,1

@@ -1,0 +1,9 @@
+Group_Type,Group,Rows,Actual_Fail_Rate,Flagged_High_Risk_Rate,Accuracy,Recall_Fail
+Gender,Female,1015,17.44,29.26,0.8305,0.8531
+Gender,Male,1337,19.22,29.39,0.8384,0.8444
+Gender,Unknown,24,16.67,25.0,0.8333,0.75
+Department,Civil,316,16.46,25.95,0.8228,0.75
+Department,Computer Science,718,11.84,20.47,0.8635,0.7882
+Department,Electronics & Communication,495,18.59,31.11,0.8182,0.8478
+Department,Information Technology,472,12.92,22.67,0.8517,0.8033
+Department,Mechanical,375,39.47,54.93,0.792,0.9324

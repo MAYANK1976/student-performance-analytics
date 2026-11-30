@@ -1,0 +1,15 @@
+Step,Detail,Rows_Affected
+0. Load,Raw rows read,2460
+1. Duplicates,Exact duplicate rows removed,60
+2. Type fix,Attendance values stored as text with '%' converted to numbers,120
+3. Range check,"Out-of-range entries clipped (e.g. attendance 110%, negative study hours)",13
+4. Standardise,Inconsistent department spellings mapped to canonical names,287
+5. Recover,Missing departments recovered from the student's other records,12
+6. Categorical,Missing gender set to 'Unknown',24
+7. Target,Rows with no Final_Score dropped (target is never imputed),24
+8. Impute,Attendance_Pct: missing filled with department-semester median,72
+8. Impute,Internal_Marks_2: missing filled with department-semester median,46
+8. Impute,Assignment_Score: missing filled with department-semester median,48
+8. Impute,Study_Hours: missing filled with department-semester median,96
+9. Derive,"Pass_Fail, Internal_Avg, Attendance_Band, Grade, Semester_Label added",2376
+10. Output,Clean rows exported,2376
